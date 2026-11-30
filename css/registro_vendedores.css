@@ -1,0 +1,5 @@
+@import url("registro_compradores.css");
+
+.tarjeta-register {
+    width: min(100%, 520px);
+}

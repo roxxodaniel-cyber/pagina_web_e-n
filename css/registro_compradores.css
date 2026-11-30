@@ -1,0 +1,194 @@
+.pagina-registrar-comprador {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.pagina-register {
+    flex: 1;
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 56px 24px;
+    background:
+        radial-gradient(ellipse at 50% 45%, rgba(212, 175, 55, 0.08), transparent 50%),
+        #121212;
+}
+
+.tarjeta-register {
+    width: min(100%, 460px);
+    padding: 40px;
+    border: 1px solid #33302a;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #1d1d1b, #171717);
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.38);
+}
+
+.register-icono {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 22px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 14px;
+    background: rgba(212, 175, 55, 0.1);
+    color: #d4af37;
+    font-size: 20px;
+}
+
+.register-etiqueta {
+    color: #d4af37;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.tarjeta-register h2 {
+    margin: 8px 0 10px;
+    color: #ffffff;
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 6vw, 38px);
+    font-weight: 500;
+}
+
+.register-descripcion {
+    margin-bottom: 26px;
+    color: #999999;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.formulario-register {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.campo-register {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo-register label {
+    color: #d5d5d5;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.campo-register input {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    border: 1px solid #393939;
+    border-radius: 8px;
+    outline: none;
+    background-color: #121212;
+    color: #ffffff;
+    font: inherit;
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.campo-register input::placeholder {
+    color: #666666;
+}
+
+.campo-register input:focus {
+    border-color: #d4af37;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.12);
+}
+
+.boton-register {
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 4px;
+    border: 0;
+    border-radius: 8px;
+    background: #d4af37;
+    color: #111111;
+    font: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.boton-register:hover {
+    transform: translateY(-1px);
+    background-color: #e8c84a;
+}
+
+.boton-register:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
+}
+
+.register-registro {
+    margin: 24px 0 0;
+    color: #999999;
+    font-size: 13px;
+    text-align: center;
+}
+
+.register-registro a {
+    color: #e0bd51;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.register-registro a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 1000px) {
+    .pagina-registrar-comprador .fondo {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px;
+        padding: 18px 5%;
+    }
+
+    .pagina-registrar-comprador .nav-izquierda {
+        flex: 1 1 100%;
+        grid-column: auto;
+        gap: 24px;
+    }
+
+    .pagina-registrar-comprador .Iconos {
+        justify-content: center;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .pagina-registrar-comprador .nav-izquierda {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .pagina-registrar-comprador .vista_comienzo {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 14px 22px;
+    }
+
+    .pagina-registrar-comprador .Iconos {
+        gap: 12px;
+    }
+
+    .pagina-register {
+        min-height: 0;
+        padding: 36px 16px;
+    }
+
+    .tarjeta-register {
+        padding: 32px 24px;
+    }
+}

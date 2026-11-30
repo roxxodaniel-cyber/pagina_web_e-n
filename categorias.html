@@ -2,29 +2,68 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width", initial-scale="1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 
     <title>Categorías</title>
 
         <link rel="icon" href="img/logo.png">
         <link rel="stylesheet" href="css/inicio.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
-    <header class="fondo">
+    <header class ="fondo">
+         <div class="nav-izquierda">
+        <div class = "logo">
 
-    <div class="logo">
-        <img src="img/logo.png" alt="Logo Eón">
-        <h1>EÓN</h1>
+            <a href="inicio.html"><img src="img/logo.png" alt="Logo Eón" class="logo-img"> </a>
+
+            <a href="inicio.html"><h1>EÓN</h1></a>
+        </div>
+
+
+
+
+            <nav class="vista_comienzo">
+                <a href="inicio.html">Inicio</a>
+                <a href="ofertas.html">Ofertas</a>
+                <a href="categorias.html">Categorías</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+
+        <div class="Iconos">
+            
+            <input type="checkbox" id="check-buscador" class="check-oculto">
+
+
+    <div class="barra-busqueda-desplegable">
+       <input type="text" placeholder="Buscar productos...">
+      <label for="check-buscador" class="cerrar-busqueda">
+     <i class="fa-solid fa-xmark"></i>
+              </label>
+     </div>
+
+
+            <label for="check-buscador" class="btn-icono" title="Búsqueda">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </label>
+            <button class="btn-icono" title="Tema claro/oscuro">
+                <i class="fa-solid fa-sun"></i>
+            </button>
+
+            <button class="btn-icono" title="Favoritos">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+            
+            <button class="btn-icono" title="Carrito">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+
+             <a href="iniciar_sesion.html" class="Inicio">Iniciar Sesión</a>
+            <a href="x" class="Registrarse">Registrarse</a>
+
     </div>
-
-    <nav class="vista_comienzo">
-        <a href="inicio.html">Inicio</a>
-        <a href="ofertas.html">Ofertas</a>
-        <a href="categorias.html">Categorías</a>
-        <a href="contacto.html">Contacto</a>
-    </nav>
 
 </header>
 
@@ -37,28 +76,28 @@
         <div class="categorias">
             
             <div class="vestido">
-                <img src="img/" alt="Vestidos">
+                <img src="img/vestido.png" alt="Vestidos">
                 <h3>Vestidos</h3>
             </div>
 
             <div class="abrigo">
-                <img src="img/" alt="Abrigos">
+                <img src="img/abrigo.png" alt="Abrigos">
                 <h2>Abrigos</h2>
             </div>
 
             <div class="chaqueta">
-                <img src="img/" alt="Chaquetas">
+                <img src="img/chaqueta.png" alt="Chaquetas">
                 <h3>Chaquetas</h3>
             </div>
 
             <div class="pantalon">
-                <img src="pantalon" alt="Pantalones">
+                <img src="img/pantalon.png" alt="Pantalones">
                 <h3>Pantalones</h3>
 
             </div>
 
             <div class="top">
-                <img src="img/" alt="Tops">
+                <img src="img/top.png" alt="Tops">
                 <h3>Tops</h3>
             </div>
 

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elige tu registro - EÓN</title>
+    <link rel="icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/inicio.css">
+    <link rel="stylesheet" href="css/registro_vendedores.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+    <body class="pagina-registrar-comprador">
+    <header class="fondo">
+        <div class="nav-izquierda">
+            <div class="logo">
+                <a href="inicio.html"><img src="img/logo.png" alt="Logo Eón" class="logo-img"></a>
+                <a href="inicio.html"><h1>EÓN</h1></a>
+            </div>
+            <nav class="vista_comienzo" aria-label="Navegación principal">
+                <a href="inicio.html">Inicio</a>
+                <a href="ofertas.html">Ofertas</a>
+                <a href="categorias.html">Categorías</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
+
+        <div class="Iconos">
+            <input type="checkbox" id="check-buscador" class="check-oculto">
+            <div class="barra-busqueda-desplegable">
+                <input type="text" placeholder="Buscar productos..." aria-label="Buscar productos">
+                <label for="check-buscador" class="cerrar-busqueda" aria-label="Cerrar búsqueda">
+                    <i class="fa-solid fa-xmark"></i>
+                </label>
+            </div>
+            <label for="check-buscador" class="btn-icono" title="Búsqueda">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </label>
+            <button type="button" class="btn-icono" title="Tema claro/oscuro">
+                <i class="fa-solid fa-sun"></i>
+            </button>
+            <button type="button" class="btn-icono" title="Favoritos">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+              
+            <a href="inicio.html" class="Registrarse">Volver a la tienda</a>
+        </div>
+    </header>
+
+    <main class="pagina-register">
+        <section class="tarjeta-register" aria-labelledby="titulo-register">
+            <div class="register-icono" aria-hidden="true">
+                <i class="fa-solid fa-user"></i>
+            </div>
+            <span class="register-etiqueta">BIENVENIDO/A A EÓN</span>
+            <h2 id="titulo-register">Registrarse</h2>
+            <p class="register-descripcion">Registrate para comenzar a comprar.</p>
+
+            <form class="formulario-register" method="post">
+                <div class="campo-register">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" placeholder="Ingresa tu nombre">
+                </div>
+                <div class="campo-register">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="tu@email.com" autocomplete="email" required>
+                </div>
+                <div class="campo-register">
+                    <label for="password">Contraseña</label>
+                    <input type="password" id="password" name="password" placeholder="Ingresa tu contraseña" autocomplete="current-password" required>
+                </div>
+                <div class="campo-register">
+                    <label for="direccion">Direccion (calle, carrera, numero)</label>
+                    <input type="text" id="direccion" name="direccion" placeholder="Ingresa la direccion del local" autocomplete="street-address" required>
+                </div>
+
+                <button class="boton-register" type="submit">
+                    Registrarse <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+            </form>
+
+            <p class="register-registro">¿Ya tienes cuenta? <a href="iniciar_sesion.html">Iniciar Sesion</a></p>
+        </section>
+    </main>
+</body>
+</html>

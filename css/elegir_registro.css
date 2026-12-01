@@ -1,0 +1,194 @@
+.pagina-elegir-registro {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #121212;
+    color: #ffffff;
+}
+
+.registro-header {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 16px 7%;
+    border-bottom: 1px solid #2d2d2d;
+}
+
+.marca-registro {
+    gap: 12px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.marca-registro img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+}
+
+.marca-registro span {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.volver-tienda {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #c9c9c9;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.volver-tienda:hover,
+.volver-tienda:focus-visible {
+    color: #d4af37;
+}
+
+.seleccion-registro {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 64px 24px;
+    background: radial-gradient(ellipse at 50% 40%, rgba(212, 175, 55, 0.08), transparent 55%);
+}
+
+.contenido-registro {
+    width: min(100%, 920px);
+    text-align: center;
+}
+
+.etiqueta-registro {
+    color: #d4af37;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.contenido-registro h1 {
+    margin: 12px 0;
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 5vw, 42px);
+    font-weight: 500;
+}
+
+.introduccion-registro {
+    margin-bottom: 36px;
+    color: #a1a1a1;
+    font-size: 15px;
+}
+
+.opciones-registro {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    text-align: left;
+}
+
+.opcion-registro {
+    min-height: 290px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
+    border: 1px solid #333333;
+    border-radius: 14px;
+    background: linear-gradient(145deg, #1d1d1b, #171717);
+    color: #ffffff;
+    text-decoration: none;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.opcion-registro:hover {
+    transform: translateY(-4px);
+    border-color: #9c812e;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.28);
+}
+
+.opcion-registro:focus-visible {
+    outline: 2px solid #d4af37;
+    outline-offset: 4px;
+}
+
+.icono-registro {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 22px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 14px;
+    background: rgba(212, 175, 55, 0.1);
+    color: #d4af37;
+    font-size: 20px;
+}
+
+.tipo-registro {
+    color: #d4af37;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.opcion-registro h2 {
+    margin: 8px 0;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.opcion-registro p {
+    margin-bottom: 24px;
+    color: #a1a1a1;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.accion-registro {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: auto;
+    color: #e0bd51;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.accion-registro i {
+    transition: transform 0.2s ease;
+}
+
+.opcion-registro:hover .accion-registro i {
+    transform: translateX(4px);
+}
+
+@media (max-width: 600px) {
+    .registro-header {
+        min-height: 70px;
+        padding: 12px 20px;
+    }
+
+    .seleccion-registro {
+        padding: 44px 18px;
+    }
+
+    .introduccion-registro {
+        margin-bottom: 26px;
+    }
+
+    .opciones-registro {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .opcion-registro {
+        min-height: 260px;
+        padding: 24px;
+    }
+}

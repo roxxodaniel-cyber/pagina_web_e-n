@@ -12,29 +12,54 @@
 <body>
 
     <header class ="fondo">
-
+         <div class="nav-izquierda">
         <div class = "logo">
 
-            <img src="img/logo.png" alt="Logo Eón" class="logo-img">
+            <a href="inicio.html"><img src="img/logo.png" alt="Logo Eón" class="logo-img"> </a>
 
-            <h1>EÓN</h1>
+            <a href="inicio.html"><h1>EÓN</h1></a>
         </div>
+
+
 
 
             <nav class="vista_comienzo">
                 <a href="inicio.html">Inicio</a>
+<<<<<<< HEAD
                 <a href="x">Ofertas</a>
                 <a href="x">Categorías</a>
                 <a href="x">Contacto</a>
+=======
+                <a href="ofertas.html">Ofertas</a>
+                <a href="categorias.html">Categorías</a>
+                <a href="contacto.html">Contacto</a>
+>>>>>>> 829c22823cb55be7766885bb75044cf6a2abba34
             </nav>
 
-                <div class="Iconos">
-            <button title="Búsqueda">
+        <div class="Iconos">
+            
+            <input type="checkbox" id="check-buscador" class="check-oculto">
+
+
+    <div class="barra-busqueda-desplegable">
+       <input type="text" placeholder="Buscar productos...">
+      <label for="check-buscador" class="cerrar-busqueda">
+     <i class="fa-solid fa-xmark"></i>
+              </label>
+     </div>
+
+
+            <label for="check-buscador" class="btn-icono" title="Búsqueda">
                 <i class="fa-solid fa-magnifying-glass"></i>
+            </label>
+            <button class="btn-icono" title="Tema claro/oscuro">
+                <i class="fa-solid fa-sun"></i>
             </button>
-            <button title="Favoritos">
+
+            <button class="btn-icono" title="Favoritos">
                 <i class="fa-regular fa-heart"></i>
             </button>
+<<<<<<< HEAD
             <button title="Carrito">
                 <i class="fa-solid fa-cart-shopping"></i>
             </button>
@@ -42,53 +67,217 @@
             <a href="login_cliente.html" class="Inicio">Iniciar Sesión</a>
             <a href="eleccion.html" class="Registrarse">Registrarse</a>
         </div>
+=======
+            
+            
+>>>>>>> 829c22823cb55be7766885bb75044cf6a2abba34
 
+             <a href="iniciar_sesion.html" class="Inicio">Iniciar Sesión</a>
+            <a href="elegir_registro.html" class="Registrarse">Registrarse</a>
 
+    </div>
 
+</header>
 
     
 
     </header>
+<<<<<<< HEAD
         <div class="buscador">
             <input type="text" placeholder="¿Que estas buscando?")
+=======
+      <div class="buscador">
+            <input type="text" placeholder="¿Que estas buscando?">
+>>>>>>> 829c22823cb55be7766885bb75044cf6a2abba34
             <button>Buscar</button>
         </div>
 
     <main>
+<<<<<<< HEAD
         <section class="explorar">
         <h1>Explora</h1>
         <h2>Nuestras Categorias</h2>
+=======
+     <section class="destacados">
+  <div class="destacados-header">
+    <div>
+      <span class="etiqueta-seccion">SELECCION</span>
+      <h2>Productos destacados</h2>
+    </div>
+    <a href="x" class="ver-todos">Ver todos</a>
+  </div>
+>>>>>>> 829c22823cb55be7766885bb75044cf6a2abba34
 
-        <div class="categorias">
-            <div class="vestido">
-                <img src="img/vestido.png" alt="vestidos">
-                <h3>Vestidos</h3>
-            </div>
-            <div class="abrigo">
-                <img src="img/abrigo.png" alt="Abrigos">
-                <h3>Abrigos</h3>
-            </div>
-            <div class="chaqueta">
-                <img src="img/chaqueta.png" alt="Chaquetas">
-                <h3>Chaquetas</h3>
-            </div>
-            <div class="pantalon">
-                <img src="img/pantalon.png" alt="Pantalones">
-                <h3>Pantalones</h3>
-            </div>
-            <div class="top">
-                <img src="img/top.png" alt="Tops">
-                <h3>Tops</h3>
-            </div>
+  <div class="grid-productos">
+    <article class="producto-tar">
+      <div class="producto-img">
+        <span class="badge badge-dorado">OFERTA</span>
+        <button type="button" class="btn-fav" aria-label="Agregar a favoritos">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+        <img src="img" alt="Producto Destacado">
+        <span class="badge-descuento">-20%</span>
+      </div>
+      <div class="producto-info">
+        <span class="producto-categoria">ABRIGOS</span>
+        <h3>Gabardina Trench Elite</h3>
+        <div class="producto-puntaje">
+          <span class="estrellas">★★★★★</span>
+          <span>4.8 (142)</span>
         </div>
+        <div class="producto-precio">
+          <span class="precio-actual">$289.900</span>
+          <del class="precio-anterior">$389.900</del>
+        </div>
+      </div>
+    </article>
 
-        <a href="x" class="ver-mas">Ver más...</a>
+    <article class="producto-tar">
+      <div class="producto-img">
+        <span class="badge badge-azul">PREMIUM</span>
+        <button type="button" class="btn-fav" aria-label="Agregar a favoritos">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+        <img src="img" alt="Producto Destacado">
+      </div>
+      <div class="producto-info">
+        <span class="producto-categoria">ABRIGOS</span>
+        <h3>Abrigo Camel Urbano</h3>
+        <div class="producto-puntaje">
+          <span class="estrellas">★★★★★</span>
+          <span>4.9 (87)</span>
+        </div>
+        <div class="producto-precio">
+          <span class="precio-actual">$459.900</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="producto-tar">
+      <div class="producto-img">
+        <span class="badge badge-dorado">PREMIUM</span>
+        <button type="button" class="btn-fav" aria-label="Agregar a favoritos">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+        <img src="img" alt="Producto Destacado">
+        <span class="badge-descuento">-21%</span>
+      </div>
+      <div class="producto-info">
+        <span class="producto-categoria">CHAQUETAS</span>
+        <h3>Chaqueta Sequin Noir</h3>
+        <div class="producto-puntaje">
+          <span class="estrellas">★★★★★</span>
+          <span>4.7 (218)</span>
+        </div>
+        <div class="producto-precio">
+          <span class="precio-actual">$329.900</span>
+          <del class="precio-anterior">$419.900</del>
+        </div>
+      </div>
+    </article>
+
+    <article class="producto-tar">
+      <div class="producto-img">
+        <span class="badge badge-dorado">MAS VENDIDO</span>
+        <button type="button" class="btn-fav" aria-label="Agregar a favoritos">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+        <img src="img" alt="Producto Destacado">
+        <span class="badge-descuento">-21%</span>
+      </div>
+      <div class="producto-info">
+        <span class="producto-categoria">CHAQUETAS</span>
+        <h3>Blazer Estructurado Negro</h3>
+        <div class="producto-puntaje">
+          <span class="estrellas">★★★★★</span>
+          <span>4.8 (156)</span>
+        </div>
+        <div class="producto-precio">
+          <span class="precio-actual">$329.900</span>
+          <del class="precio-anterior">$419.900</del>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+       <section class="destacados">
+  <div class="destacados-header">
+    <div>
+      <span class="etiqueta-seccion">EXPLORA</span>
+      <h2>Nuestras categorías</h2>
+    </div>
+    <a href="categorias.html" class="ver-todos">Ver todas</a>
+  </div>
+
+  <div class="grid-productos">
+
+    <article class="producto-tar">
+      <div class="producto-img">
+        <img src="img/vestido.png" alt="Vestidos">
+      </div>
+      <div class="producto-info">
+        <span class="producto-categoria">MODA FEMENINA</span>
+        <h3>Vestidos</h3>
+      </div>
+    </article>
+
+    <article class="producto-tar">
+      <div class="producto-img">
+        <img src="img/abrigo.png" alt="Abrigos">
+      </div>
+      <div class="producto-info">
+        <span class="producto-categoria">MODA FEMENINA</span>
+        <h3>Abrigos</h3>
+      </div>
+    </article>
+
+    <article class="producto-tar">
+      <div class="producto-img">
+        <img src="img/chaqueta.png" alt="Chaquetas">
+      </div>
+      <div class="producto-info">
+        <span class="producto-categoria">MODA FEMENINA</span>
+        <h3>Chaquetas</h3>
+      </div>
+    </article>
+
+    <article class="producto-tar">
+      <div class="producto-img">
+        <img src="img/pantalon.png" alt="Pantalones">
+      </div>
+      <div class="producto-info">
+        <span class="producto-categoria">MODA FEMENINA</span>
+        <h3>Pantalones</h3>
+      </div>
+    </article>
+
+    <article class="producto-tar">
+      <div class="producto-img">
+        <img src="img/top.png" alt="Tops">
+      </div>
+      <div class="producto-info">
+        <span class="producto-categoria">MODA FEMENINA</span>
+        <h3>Tops</h3>
+      </div>
+    </article>
+
+  </div>
+</section>
 
 
 
+<<<<<<< HEAD
     <main>
     
         <section class="Contenido">
+=======
+    
+
+
+     
+     <section class="Contenido">
+>>>>>>> 829c22823cb55be7766885bb75044cf6a2abba34
         <h2>Eon</h2>
         <p>No es en el linea es en lineo</p>
     </section>

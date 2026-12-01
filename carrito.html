@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi carrito - EÓN</title>
+    <link rel="icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/inicio.css">
+    <link rel="stylesheet" href="css/carrito.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body class="pagina-carrito-body">
+    <header class="fondo">
+        <div class="nav-izquierda">
+            <div class="logo">
+                <a href="inicio.html"><img src="img/logo.png" alt="Logo Eón" class="logo-img"></a>
+                <a href="inicio.html"><h1>EÓN</h1></a>
+            </div>
+            <nav class="vista_comienzo" aria-label="Navegación principal">
+                <a href="inicio.html">Inicio</a>
+                <a href="ofertas.html">Ofertas</a>
+                <a href="categorias.html">Categorías</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
+
+        <div class="Iconos">
+            <input type="checkbox" id="check-buscador" class="check-oculto">
+            <div class="barra-busqueda-desplegable">
+                <input type="text" placeholder="Buscar productos..." aria-label="Buscar productos">
+                <label for="check-buscador" class="cerrar-busqueda" aria-label="Cerrar búsqueda">
+                    <i class="fa-solid fa-xmark"></i>
+                </label>
+            </div>
+            <label for="check-buscador" class="btn-icono" title="Búsqueda">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </label>
+            <button type="button" class="btn-icono" title="Tema claro/oscuro">
+                <i class="fa-solid fa-sun"></i>
+            </button>
+            <button type="button" class="btn-icono" title="Favoritos">
+                <i class="fa-regular fa-heart"></i>
+            </button>
+            <a href="iniciar_sesion.html" class="Inicio">Iniciar Sesión</a>
+            <a href="elegir_registro.html" class="Registrarse">Registrarse</a>
+        </div>
+    </header>
+
+    <main class="pagina-carrito">
+        <section class="tarjeta-carrito" aria-labelledby="titulo-carrito">
+            <div class="encabezado-carrito">
+                <span class="carrito-etiqueta">TU SELECCIÓN</span>
+                <h1 id="titulo-carrito">Mi carrito</h1>
+                <p>Revisa tus productos antes de finalizar tu compra.</p>
+            </div>
+
+            <div class="productos-carrito">
+                <div class="estado-carrito-vacio">
+                    <div class="carrito-icono" aria-hidden="true">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <h2>Tu carrito está vacío</h2>
+                    <p>Cuando encuentres algo que te guste, agrégalo aquí para continuar.</p>
+                    <a class="boton-carrito" href="categorias.html">
+                        Explorar categorías <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>

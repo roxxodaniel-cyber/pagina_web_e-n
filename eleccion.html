@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Elige tipo de usuario - EÓN</title>
+    <link rel="icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/eleccion.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <main class="register-container">
+    
+    <img class="logo" src="img/logo.png" alt="Logo Eón" class="register-logo">
+    
+    <br>
+
+    <a href="inicio.html" class="back-link"> 
+        <span>&larr;</span> Volver al inicio
+    </a>
+
+    <header class="encabezado-registro">
+        <h1>Crear cuenta</h1>
+        <p>¿Cómo quieres unirte a EÓN?</p>
+    </header>
+
+    <section class="tarjetas-rol" aria-label="Selecciona tipo de cuenta">
+
+        <button type="button" class="tarjeta-rol tarjeta-vendedor" onclick="location.href='registro_vendedor.html'">
+        <div class="icono-tarjeta">
+            <i class="fa-solid fa-store"></i>
+        </div>
+        <h2>Vendedor</h2>
+        <p class="descripcion-tarjeta">Vende tus prendas en la plataforma EÓN</p>
+        <div class="accion-tarjeta">
+            <span>Registrarme como<br>vendedor</span>
+            <span class="flecha">&rarr;</span>
+        </div>
+        </button>
+
+        <button type="button" class="tarjeta-rol tarjeta-cliente" onclick="location.href='registro_cliente.html'">
+        <div class="icono-tarjeta">
+            <i class="fa-regular fa-user"></i>
+        </div>
+        <h2>Cliente</h2>
+        <p class="descripcion-tarjeta">Compra las mejores prendas de moda</p>
+        <div class="accion-tarjeta">
+            <span>Registrarme como<br>cliente</span>
+            <span class="flecha">&rarr;</span>
+        </div>
+        </button>
+
+    </section>
+
+    <footer class="pie-registro">
+        <p>¿Ya tienes cuenta? <a href="login_cliente.html">Ingresar</a></p>
+    </footer>
+
+    </main>
+
+</body>
+</html>

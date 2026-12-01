@@ -1,0 +1,66 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "Administrador Eón",
+      "email": "admin@eon.com",
+      "password": "$2a$10$rrOjFmvfcJTY4cnXttCGg.dOVfzJMk0OPTXtsmHtTvOV/zq9otSq6",
+      "id_rol": 1,
+      "activo": true
+    },
+    {
+      "id": 2,
+      "username": "Maria",
+      "email": "emaria@eon.com",
+      "password": "$2a$10$OqWR.MWjUyKtCBx/xn.pGe6hBUjSS5.5RSFhuy/.hHbIFiwx7I9w.",
+      "id_rol": 2,
+      "activo": true
+    },
+    {
+      "id": 3,
+      "username": "Carolina",
+      "email": "ecarolina@eon.com",
+      "password": "$2a$10$7bP71k0BVz.GKapA99/2Cu6PuL47dgAt1ErmGGMjF21GGYK2b7SBW",
+      "id_rol": 3,
+      "activo": true
+    },
+    {
+      "id": 4,
+      "username": "Laura Gomez",
+      "email": "claurag@eon.com",
+      "password": "$2a$10$KkNHIk8Oa4.dVXuReSm7OOSMMHaIBT6d.ijBLHQjcH0e2RjRGRP9a",
+      "id_rol": 3,
+      "activo": true
+    }
+  ],
+  "usuarios_rol": [],
+  "historial_pagos": [],
+  "metodos_pago": [],
+  "cupones": [],
+  "inventario": [],
+  "categoria": [],
+  "envios": [],
+  "valoracion": [],
+  "productos": [],
+  "facturas": [],
+  "direcciones": [],
+  "carrito_detalles": [],
+  "roles": [
+    {
+      "id_rol": 1,
+      "name": "admin"
+    },
+    {
+      "id_rol": 2,
+      "name": "vendedor"
+    },
+    {
+      "id_rol": 3,
+      "name": "cliente"
+    }
+  ],
+  "pedidos": [],
+  "carrito": [],
+  "detalles_pedido": [],
+  "favoritos": []
+}

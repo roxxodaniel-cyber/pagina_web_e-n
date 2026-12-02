@@ -67,6 +67,13 @@
     gap: 20px;
 }
 
+.recuperar {
+    margin: 24px 0 0;
+    color: #999999;
+    font-size: 13px;
+    text-align: right;
+}
+
 .campo-login {
     display: flex;
     flex-direction: column;
@@ -104,30 +111,27 @@
 
 .boton-login {
     min-height: 50px;
+    width: 100%;
+
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 10px;
-    margin-top: 4px;
-    border: 0;
-    border-radius: 8px;
+
+    position: relative;
+
     background: #d4af37;
     color: #111111;
-    font: inherit;
+    border: none;
+    border-radius: 8px;
+
     font-size: 15px;
     font-weight: 700;
     cursor: pointer;
-    transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
-.boton-login:hover {
-    transform: translateY(-1px);
-    background-color: #e8c84a;
-}
-
-.boton-login:focus-visible {
-    outline: 2px solid #ffffff;
-    outline-offset: 3px;
+.boton-login i {
+    position: absolute;
+    right: 16px;
 }
 
 .login-registro {

@@ -1,50 +1,33 @@
 {
   "users": [
     {
-      "id": 1,
-      "username": "Administrador Eón",
-      "email": "admin@eon.com",
-      "password": "$2a$10$rrOjFmvfcJTY4cnXttCGg.dOVfzJMk0OPTXtsmHtTvOV/zq9otSq6",
+      "id_usuario": 1,
+      "nombre": "Administrador Eón",
+      "correo": "admin@eon.com",
+      "contrasena": "$2a$10$rdUsFH95ZJB/D2ABDr7V1uOayxgWY6enVYpmVgbOheKa6r/sC1kbe",
+      "fecha_registro": "2026-12-02T17:43:52.414Z",
       "id_rol": 1,
       "activo": true
     },
     {
-      "id": 2,
-      "username": "Maria",
-      "email": "emaria@eon.com",
-      "password": "$2a$10$OqWR.MWjUyKtCBx/xn.pGe6hBUjSS5.5RSFhuy/.hHbIFiwx7I9w.",
+      "id_usuario": 2,
+      "nombre": "María",
+      "correo": "emaria@eon.com",
+      "contrasena": "$2a$10$1bOSvBGp7avvwNex0M/e6Oh0qvz/jtn.aO0hBnd3Y7yVqu3SMx9k6",
+      "fecha_registro": "2026-12-02T17:45:32.346Z",
       "id_rol": 2,
       "activo": true
     },
     {
-      "id": 3,
-      "username": "Carolina",
-      "email": "ecarolina@eon.com",
-      "password": "$2a$10$7bP71k0BVz.GKapA99/2Cu6PuL47dgAt1ErmGGMjF21GGYK2b7SBW",
-      "id_rol": 3,
-      "activo": true
-    },
-    {
-      "id": 4,
-      "username": "Laura Gomez",
-      "email": "claurag@eon.com",
-      "password": "$2a$10$KkNHIk8Oa4.dVXuReSm7OOSMMHaIBT6d.ijBLHQjcH0e2RjRGRP9a",
+      "id_usuario": 3,
+      "nombre": "Laura",
+      "correo": "claurag@eon.com",
+      "contrasena": "$2a$10$vCn27fE0RC.WqwVrKmTO.ufimIEJ3qIvO20YezFCiZvPFH6JVaFli",
+      "fecha_registro": "2026-12-02T17:45:32.436Z",
       "id_rol": 3,
       "activo": true
     }
   ],
-  "usuarios_rol": [],
-  "historial_pagos": [],
-  "metodos_pago": [],
-  "cupones": [],
-  "inventario": [],
-  "categoria": [],
-  "envios": [],
-  "valoracion": [],
-  "productos": [],
-  "facturas": [],
-  "direcciones": [],
-  "carrito_detalles": [],
   "roles": [
     {
       "id_rol": 1,
@@ -59,8 +42,339 @@
       "name": "cliente"
     }
   ],
-  "pedidos": [],
-  "carrito": [],
-  "detalles_pedido": [],
-  "favoritos": []
+  "vendedores": [
+    {
+      "id_vendedor": 1,
+      "id_usuario": 3,
+      "nombre_emprendimiento": "Tech & Hogar Store",
+      "telefono": "+573205554433"
+    },
+    {
+      "id_vendedor": 2,
+      "id_usuario": 1,
+      "nombre_emprendimiento": "SportFit Colombia",
+      "telefono": "+573001234567"
+    },
+    {
+      "id_vendedor": 1,
+      "id_usuario": 2,
+      "nombre_emprendimiento": "Estética Eón María",
+      "telefono": "+573001112233"
+    }
+  ],
+  "compradores": [
+    {
+      "id_comprador": 1,
+      "id_usuario": 2,
+      "apellido": "Martínez"
+    },
+    {
+      "id_comprador": 2,
+      "id_usuario": 3,
+      "apellido": "Rodríguez"
+    },
+    {
+      "id_comprador": 1,
+      "id_usuario": 3,
+      "apellido": "Gómez"
+    }
+  ],
+  "historial_pagos": [
+    {
+      "id_historial": 1,
+      "id_pedido": 1,
+      "id_metodo": 1,
+      "monto_pagado": 539.99,
+      "fecha_pago": "2026-11-29 11:11:30",
+      "estado_pago": "Aprobado"
+    },
+    {
+      "id_historial": 2,
+      "id_pedido": 2,
+      "id_metodo": 2,
+      "monto_pagado": 389.5,
+      "fecha_pago": "2026-12-01 17:01:40",
+      "estado_pago": "Aprobado"
+    }
+  ],
+  "metodos_pago": [
+    {
+      "id_metodo": 1,
+      "nombre_metodo": "Tarjeta de Crédito",
+      "descripcion": "Pago con tarjetas Visa, Mastercard o American Express."
+    },
+    {
+      "id_metodo": 2,
+      "nombre_metodo": "PSE",
+      "descripcion": "Transferencia bancaria electrónica directa desde cuenta de ahorros o corriente."
+    },
+    {
+      "id_metodo": 3,
+      "nombre_metodo": "Pago Contra Entrega",
+      "descripcion": "Pago en efectivo al momento de recibir el paquete."
+    }
+  ],
+  "cupones": [
+    {
+      "id_cupon": 1,
+      "codigo": "BIENVENIDO10",
+      "descuento_porcentaje": 10,
+      "activo": 1
+    },
+    {
+      "id_cupon": 2,
+      "codigo": "VERANO25",
+      "descuento_porcentaje": 25,
+      "activo": 1
+    },
+    {
+      "id_cupon": 3,
+      "codigo": "BLACKFRIDAY50",
+      "descuento_porcentaje": 50,
+      "activo": 0
+    }
+  ],
+  "inventario": [
+    {
+      "id_inventario": 1,
+      "id_producto": 1,
+      "stock": 45,
+      "ubicacion_bodega": "Bodega Norte - Pasillo A1"
+    },
+    {
+      "id_inventario": 2,
+      "id_producto": 2,
+      "stock": 18,
+      "ubicacion_bodega": "Bodega Central - Pasillo C3"
+    },
+    {
+      "id_inventario": 3,
+      "id_producto": 3,
+      "stock": 30,
+      "ubicacion_bodega": "Bodega Sur - Pasillo D2"
+    }
+  ],
+  "categoria": [
+    {
+      "id_categoria": 1,
+      "nombre_categoria": "Electrónica",
+      "descripcion": "Dispositivos electrónicos, accesorios y tecnología para el hogar y oficina."
+    },
+    {
+      "id_categoria": 2,
+      "nombre_categoria": "Hogar y Cocina",
+      "descripcion": "Artículos de decoración, electrodomésticos y utensilios de cocina."
+    },
+    {
+      "id_categoria": 3,
+      "nombre_categoria": "Deportes",
+      "descripcion": "Equipamiento deportivo, ropa atlética y accesorios de entrenamiento."
+    }
+  ],
+  "envios": [
+    {
+      "id_envio": 1,
+      "id_pedido": 1,
+      "empresa_envio": "Servientrega",
+      "numero_guia": "GUIA-987654321",
+      "estado_envio": "Entregado"
+    },
+    {
+      "id_envio": 2,
+      "id_pedido": 2,
+      "empresa_envio": "Coordinadora",
+      "numero_guia": "GUIA-123456789",
+      "estado_envio": "En tránsito"
+    }
+  ],
+  "valoracion": [
+    {
+      "id_valoracion": 1,
+      "id_comprador": 2,
+      "id_producto": 1,
+      "calificacion": 5,
+      "comentario": "Excelente sonido y la batería dura muchísimo.",
+      "fecha": "2026-11-30 15:40:00"
+    },
+    {
+      "id_valoracion": 2,
+      "id_comprador": 2,
+      "id_producto": 3,
+      "calificacion": 4,
+      "comentario": "Muy prácticas para entrenar en casa, buen agarre.",
+      "fecha": "2026-12-01 08:20:00"
+    }
+  ],
+  "productos": [
+    {
+      "id_producto": 1,
+      "id_vendedor": 2,
+      "nombre_producto": "Audífonos Inalámbricos Pro",
+      "descripcion": "Audífonos con cancelación activa de ruido y batería de 30 horas.",
+      "precio": 249.99,
+      "id_categoria": 1
+    },
+    {
+      "id_producto": 2,
+      "id_vendedor": 2,
+      "nombre_producto": "Cafetera Espresso Automática",
+      "descripcion": "Cafetera de acero inoxidable con espumador de leche integrado.",
+      "precio": 389.5,
+      "id_categoria": 2
+    },
+    {
+      "id_producto": 3,
+      "id_vendedor": 2,
+      "nombre_producto": "Mancuernas Ajustables 20kg",
+      "descripcion": "Par de mancuernas con selector rápido de peso antideslizante.",
+      "precio": 145,
+      "id_categoria": 3
+    }
+  ],
+  "facturas": [
+    {
+      "id_factura": 1,
+      "id_pedido": 1,
+      "fecha_emision": "2026-11-29 11:12:00",
+      "monto_total": 539.99
+    },
+    {
+      "id_factura": 2,
+      "id_pedido": 2,
+      "fecha_emision": "2026-12-01 17:02:15",
+      "monto_total": 389.5
+    }
+  ],
+  "direcciones": [
+    {
+      "id_direccion": 1,
+      "id_usuario": 1,
+      "calle": "Calle 85 # 15-40",
+      "ciudad": "Bogotá",
+      "codigo_postal": "110221",
+      "pais": "Colombia"
+    },
+    {
+      "id_direccion": 2,
+      "id_usuario": 2,
+      "calle": "Carrera 43A # 1-50",
+      "ciudad": "Medellín",
+      "codigo_postal": "050021",
+      "pais": "Colombia"
+    },
+    {
+      "id_direccion": 3,
+      "id_usuario": 3,
+      "calle": "Avenida 6N # 28-10",
+      "ciudad": "Cali",
+      "codigo_postal": "760046",
+      "pais": "Colombia"
+    },
+    {
+      "id_direccion": 1,
+      "id_usuario": 2,
+      "calle": "Calle 85 # 15-40, Local 201",
+      "ciudad": "Bogotá",
+      "codigo_postal": "110221",
+      "pais": "Colombia"
+    },
+    {
+      "id_direccion": 2,
+      "id_usuario": 3,
+      "calle": "Carrera 43A # 1-50, Apto 402",
+      "ciudad": "Medellín",
+      "codigo_postal": "050021",
+      "pais": "Colombia"
+    }
+  ],
+  "pedidos": [
+    {
+      "id_pedido": 1,
+      "id_comprador": 2,
+      "fecha_pedido": "2026-11-29 11:10:00",
+      "estado": "Entregado",
+      "id_direccion": 1,
+      "total": 539.99
+    },
+    {
+      "id_pedido": 2,
+      "id_comprador": 3,
+      "fecha_pedido": "2026-12-01 17:00:00",
+      "estado": "En camino",
+      "id_direccion": 2,
+      "total": 389.5
+    }
+  ],
+  "detalles_pedido": [
+    {
+      "id_detalle_pedido": 1,
+      "id_pedido": 1,
+      "id_producto": 1,
+      "cantidad": 1,
+      "precio_unitario": 249.99
+    },
+    {
+      "id_detalle_pedido": 2,
+      "id_pedido": 1,
+      "id_producto": 3,
+      "cantidad": 2,
+      "precio_unitario": 145
+    },
+    {
+      "id_detalle_pedido": 3,
+      "id_pedido": 2,
+      "id_producto": 2,
+      "cantidad": 1,
+      "precio_unitario": 389.5
+    }
+  ],
+  "carrito": [
+    {
+      "id_carrito": 1,
+      "id_comprador": 2,
+      "fecha_creacion": "2026-11-28 10:05:00"
+    },
+    {
+      "id_carrito": 2,
+      "id_comprador": 3,
+      "fecha_creacion": "2026-12-01 16:20:45"
+    }
+  ],
+  "carrito_detalles": [
+    {
+      "id_detalle_carrito": 1,
+      "id_carrito": 1,
+      "id_producto": 1,
+      "cantidad": 1
+    },
+    {
+      "id_detalle_carrito": 2,
+      "id_carrito": 1,
+      "id_producto": 3,
+      "cantidad": 2
+    },
+    {
+      "id_detalle_carrito": 3,
+      "id_carrito": 2,
+      "id_producto": 2,
+      "cantidad": 1
+    }
+  ],
+  "favoritos": [
+    {
+      "id_favorito": 1,
+      "id_comprador": 2,
+      "id_producto": 2
+    },
+    {
+      "id_favorito": 2,
+      "id_comprador": 3,
+      "id_producto": 1
+    },
+    {
+      "id_favorito": 3,
+      "id_comprador": 1,
+      "id_producto": 3
+    }
+  ]
 }

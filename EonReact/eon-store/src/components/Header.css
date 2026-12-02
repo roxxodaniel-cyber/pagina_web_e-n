@@ -1,0 +1,159 @@
+/* Header Base */
+.fondo {
+    display: grid;
+    grid-template-columns: auto 1fr auto; 
+    align-items: center;
+    padding: 20px 50px;
+    border-bottom: 1px solid #333;
+}
+
+.nav-izquierda {
+    display: flex;
+    align-items: center;
+    gap: 60px; 
+    grid-column: 1 / 3; 
+    justify-content: space-between; 
+    width: 100%;
+}
+
+.logo {
+    display: flex;
+    align-items: center; 
+    gap: 12px; 
+}
+
+.logo-img {
+    height: 45px; 
+    width: auto; 
+}
+
+.logo h1 { 
+    font-family: Georgia, serif;
+    font-size: 30px;
+    letter-spacing: 3px;
+    color: #fff;
+}
+
+.vista_comienzo {
+    display: flex;
+    gap: 40px; 
+    justify-content: center; 
+    flex: 1; 
+}
+
+.vista_comienzo a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+    position: relative; 
+}
+
+.vista_comienzo a:hover, .vista_comienzo a.activo {
+    color: #d4af37;
+}
+
+.Iconos {
+    display: flex;
+    align-items: center;    
+    gap: 15px;
+}
+
+.btn-icono {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #cccccc;
+    font-size: 20px; 
+    transition: color 0.3s;
+}
+
+.btn-icono:hover, .btn-icono.lupa-activa {
+    color: #d4af37;
+}
+
+.barra-busqueda-desplegable {
+    display: flex;
+    align-items: center;
+    background-color: #262626; 
+    border-radius: 20px;
+    width: 0; 
+    opacity: 0;
+    overflow: hidden;
+    transition: width 0.4s ease, opacity 0.3s ease, padding 0.4s ease;
+}
+
+.barra-busqueda-desplegable.abierta {
+    width: 220px;
+    opacity: 1;
+    padding: 8px 15px;
+    margin-right: 10px;
+}
+
+.barra-busqueda-desplegable input {
+    background: none;
+    border: none;
+    color: #ffffff;
+    outline: none;
+    font-size: 14px;
+    width: 100%;
+}
+
+.cerrar-busqueda {
+    background: none;
+    border: none;
+    color: #888888;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 0 15px;
+}
+
+.Inicio {
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 15px; 
+}
+
+.Registrarse {
+    background-color: #d4af37;
+    color: #111111;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.Iconos {
+    display: flex;
+    align-items: center;    
+    gap: 15px;
+}
+
+.btn-icono {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #cccccc;
+    font-size: 20px; 
+    transition: color 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-icono:hover {
+    color: #d4af37;
+}
+
+
+.nav-izquierda {
+    display: flex;
+    align-items: center;
+    gap: 60px; 
+}
+
+.vista_comienzo {
+    display: flex;
+    gap: 40px; 
+}

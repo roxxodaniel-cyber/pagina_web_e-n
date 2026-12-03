@@ -26,6 +26,46 @@
       "fecha_registro": "2026-12-02T17:45:32.436Z",
       "id_rol": 3,
       "activo": true
+    },
+    {
+      "id_usuario": 4,
+      "nombre": "Juanito",
+      "correo": "Chapst@gmail.com",
+      "contrasena": "$2b$10$6DsV57/x2SYrl9ajA83cl.vOQ42ppNIIFl2.Ple8v6qv0Hec6xO/6",
+      "fecha_registro": "2026-12-03T01:51:10.625Z",
+      "activo": true
+    },
+    {
+      "id_usuario": 5,
+      "nombre": "PEPE",
+      "correo": "Danian22t@gmail.com",
+      "contrasena": "$2b$10$Taxn5Z1V75JG/Gd7fjldd.K70z/h3KqmQKuf/Dp9lqYVouRMZZo9q",
+      "fecha_registro": "2026-12-03T01:56:17.237Z",
+      "activo": true
+    },
+    {
+      "id_usuario": 6,
+      "nombre": "Dayana ",
+      "correo": "Dayanita@gamail.com",
+      "contrasena": "$2b$10$lHm.EaxMl/NRM9cz9Fs36upvvHRE15oano5m75ulokHDjX/un0kvi",
+      "fecha_registro": "2026-12-03T02:28:14.020Z",
+      "activo": true
+    },
+    {
+      "id_usuario": 7,
+      "nombre": "Diana",
+      "correo": "roaDan@gmail.com",
+      "contrasena": "$2b$10$hAXTQg/wAgbNkGX8UOz1suu2DV1NoHERbGBWbesarjPcJnIsJ7pOC",
+      "fecha_registro": "2026-12-03T02:35:41.709Z",
+      "activo": true
+    },
+    {
+      "id_usuario": 8,
+      "nombre": "Sandra",
+      "correo": "Sandra_q12@gmail.com",
+      "contrasena": "$2b$10$0do3OSUlp4ySWRhHUN1hXehtwH0sKqsXrjaaHm.PLHdYp2wjLS3D2",
+      "fecha_registro": "2026-12-03T03:01:35.917Z",
+      "activo": true
     }
   ],
   "roles": [

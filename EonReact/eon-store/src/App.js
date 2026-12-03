@@ -4,30 +4,63 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 import Inicio from './pages/Inicio';
 import Contacto from './pages/Contacto';
-import Carrito from './pages/Carrito';
-
-import Ofertas from './pages/Ofertas'; 
+import Ofertas from './pages/Ofertas';
 import Categorias from './pages/Categorias';
+import Carrito from './pages/Carrito';
+import IniciarSesion from './pages/IniciarSesion';
+import ElegirRegistro from './pages/ElegirRegistro';
+import RegistroVendedor from './pages/RegistroVendedor';
+import RegistroComprador from './pages/RegistroComprador';
 import './App.css';
 
 function App() {
   return (
     <Router>
-      <div className="App" style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh', backgroundColor: '#121212' }}>
-        <Header />
-        
-        <main style={{ flex: 1 }}> 
-          <Routes>
-            <Route path="/" element={<Inicio />} />
-            <Route path="/contacto" element={<Contacto />} />
-           
-            <Route path="/ofertas" element={<Ofertas />} />
-            <Route path="/categorias" element={<Categorias />} />
-          </Routes>
-        </main>
+      <Routes>
+        <Route path="/" element={
+          <div className="App" style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh', backgroundColor: '#121212' }}>
+            <Header />
+            <main style={{ flex: 1 }}><Inicio /></main>
+            <Footer />
+          </div>
+        } />
 
-        <Footer />
-      </div>
+        <Route path="/ofertas" element={
+          <div className="App" style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh', backgroundColor: '#121212' }}>
+            <Header /><main style={{ flex: 1 }}><Ofertas /></main><Footer />
+          </div>
+        } />
+
+        <Route path="/contacto" element={
+          <div className="App" style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh', backgroundColor: '#121212' }}>
+            <Header /><main style={{ flex: 1 }}><Contacto /></main><Footer />
+          </div>
+        } />
+
+        <Route path="/categorias" element={
+          <div className="App" style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh', backgroundColor: '#121212' }}>
+            <Header /><main style={{ flex: 1 }}><Categorias /></main><Footer />
+          </div>
+        } />
+
+        <Route path="/carrito" element={
+          <div className="App" style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh', backgroundColor: '#121212' }}>
+            <Header /><main style={{ flex: 1 }}><Carrito /></main><Footer />
+          </div>
+        } />
+
+        <Route path="/iniciar-sesion" element={
+          <div className="App" style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh', backgroundColor: '#121212' }}>
+            <Header /><main style={{ flex: 1 }}><IniciarSesion /></main>
+          </div>
+        } />
+
+        <Route path="/elegir-registro" element={<ElegirRegistro />} />
+        <Route path="/registro" element={<ElegirRegistro />} />
+        <Route path="/registro-vendedor" element={<RegistroVendedor />} />
+        <Route path="/registro-comprador" element={<RegistroComprador />} />
+
+      </Routes>
     </Router>
   );
 }

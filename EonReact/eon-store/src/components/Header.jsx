@@ -4,7 +4,7 @@ import './Header.css';
 
 const Header = () => {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
-  const location = useLocation(); // Para saber en qué página estamos
+  const location = useLocation(); 
 
   return (
     <header className="fondo">
@@ -50,7 +50,7 @@ const Header = () => {
 </Link>
         
         <Link to="/iniciar-sesion" className="Inicio">Iniciar Sesión</Link>
-        <Link to="/registro" className="Registrarse">Registrarse</Link>
+       <Link to="/elegir-registro" className="Registrarse">Registrarse</Link>
       </div>
     </header>
   );

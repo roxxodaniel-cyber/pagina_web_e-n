@@ -157,3 +157,15 @@
     display: flex;
     gap: 40px; 
 }
+
+.boton-perfil {
+  cursor: pointer;
+  font-size: 19px;
+  color: #D4AF37;
+  transition: 0.3s;
+}
+
+.boton-perfil:hover {
+  color: #ffffff;
+  transform: scale(1.1);
+}

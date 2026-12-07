@@ -12,6 +12,7 @@ import ElegirRegistro from './pages/ElegirRegistro';
 import RegistroVendedor from './pages/RegistroVendedor';
 import RegistroComprador from './pages/RegistroComprador';
 import './App.css';
+import PanelComprador from './pages/panelComprador';
 
 function App() {
   return (
@@ -54,6 +55,21 @@ function App() {
             <Header /><main style={{ flex: 1 }}><IniciarSesion /></main>
           </div>
         } />
+
+        <Route path="/panel-comprador" element={
+          <div className="App" style={{
+            display: 'flex',
+            flexDirection: 'column',
+            minHeight: '100vh',
+            backgroundColor: '#121212'
+            }}>
+              <Header />
+              <main style={{ flex: 1 }}>
+                <PanelComprador />
+                </main>
+                <Footer />
+                </div>
+} />
 
         <Route path="/elegir-registro" element={<ElegirRegistro />} />
         <Route path="/registro" element={<ElegirRegistro />} />

@@ -66,6 +66,15 @@
       "contrasena": "$2b$10$0do3OSUlp4ySWRhHUN1hXehtwH0sKqsXrjaaHm.PLHdYp2wjLS3D2",
       "fecha_registro": "2026-12-03T03:01:35.917Z",
       "activo": true
+    },
+    {
+      "id_usuario": 9,
+      "nombre": "ayo",
+      "correo": "ayo@gmail.com",
+      "contrasena": "$2a$10$O/lO7mcDZdoRcHgi7bjhQedTwRmOD/8uXgZaSTS2OLoXtS4A3IiHi",
+      "fecha_registro": "2026-12-06T23:17:45.746Z",
+      "id_rol": 3,
+      "activo": true
     }
   ],
   "roles": [

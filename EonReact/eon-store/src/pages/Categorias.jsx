@@ -6,7 +6,7 @@ const Categorias = () => {
     <main>
       <section className="explorar">
         <h2 style={{ color: '#d4af37', fontSize: '20px', marginBottom: '10px' }}>Explora</h2>
-        <h1 style={{ fontSize: '30px', marginBottom: '20px' }}>Nuestras categorías</h1>
+        <h1 style={{ fontSize: '30px', marginBottom: '20px', color: 'var(--texto-principal)' }}>Nuestras categorías</h1>
 
         <div className="categorias">
           <Link to="/productos" className="categoria-item" style={{ textDecoration: 'none', color: 'inherit' }}>

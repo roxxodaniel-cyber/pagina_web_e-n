@@ -1,10 +1,14 @@
 import React from 'react';
 import { Link } from 'react-router-dom'; 
+import Carrusel from '../components/Carrusel';
+
 
 const Inicio = () => {
   return (
     <main>
      
+      <Carrusel />
+
       <div className="buscador">
         <input type="text" placeholder="¿Qué estás buscando?" />
         <button>Buscar</button>
@@ -63,7 +67,7 @@ const Inicio = () => {
       </section>
 
   
-      <section className="destacados" style={{ backgroundColor: '#121212' }}>
+     <section className="destacados">
         <div className="destacados-header">
           <div>
             <span className="etiqueta-seccion">EXPLORA</span>

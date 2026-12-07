@@ -20,7 +20,7 @@ const RegistroVendedor = () => {
           nombre: formData.nombre,
           correo: formData.correo,
           contrasena: formData.contrasena,
-          rol: 2, 
+         id_rol: 2, 
           datosExtra: {} 
         })
       });

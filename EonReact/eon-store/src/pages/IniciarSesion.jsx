@@ -22,16 +22,22 @@ const IniciarSesion = () => {
 
       const data = await response.json();
 
-      if (response.ok) {
+     if (response.ok) {
         localStorage.setItem('usuarioEon', JSON.stringify(data));
-
         window.dispatchEvent(new Event('usuarioEonActualizado'));
-
         alert(`Bienvenido/a, ${data.nombre}`);
 
-         navigate('/');
-       
-
+        // --- LÓGICA DE REDIRECCIÓN POR ROL ---
+        if (data.id_rol === 1) {
+          navigate('/admin');
+        } else if (data.id_rol === 2) {
+          navigate('/panel-vendedor');
+        } else if (data.id_rol === 3) {
+          navigate('/panel-comprador');
+        } else {
+          navigate('/');
+        }
+        // -------------------------------------
       } else {
         alert(data.error);
       }

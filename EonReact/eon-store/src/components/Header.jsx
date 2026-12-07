@@ -1,11 +1,13 @@
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useContext } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import './Header.css';
+import { TemaContext } from '../context/TemaContext';
+
 
 const Header = () => {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
-
+ const { isDarkMode, toggleTema } = useContext(TemaContext);
   const [usuario, setUsuario] = useState(() => {
     try {
       return JSON.parse(localStorage.getItem('usuarioEon') || 'null');
@@ -99,8 +101,9 @@ const Header = () => {
           <i className="fa-solid fa-magnifying-glass"></i>
         </button>
 
-        <button type="button" className="btn-icono" title="Tema claro/oscuro">
-          <i className="fa-solid fa-sun"></i>
+        <button type="button" className="btn-icono" title="Cambiar tema" onClick={toggleTema}>
+          
+          <i className={`fa-solid ${isDarkMode ? 'fa-sun' : 'fa-moon'}`}></i>
         </button>
 
         <button type="button" className="btn-icono" title="Favoritos">
@@ -112,14 +115,31 @@ const Header = () => {
         </Link>
 
         {usuario ? (
-          <button
-            type="button"
-            className="btn-icono boton-perfil"
-            title="Mi cuenta"
-            onClick={irAlPanel}
-          >
-            <i className="fa-solid fa-user"></i>
-          </button>
+  <div style={{ display: 'flex', alignItems: 'center', gap: '15px' }}>
+    <button
+      type="button"
+      className="btn-icono boton-perfil"
+      title="Mi cuenta"
+      onClick={irAlPanel}
+    >
+      <i className="fa-solid fa-user"></i>
+    </button>
+    
+    {/* BOTÓN DE CERRAR SESIÓN temporal */}
+    <button 
+      type="button" 
+      className="btn-icono" 
+      title="Cerrar sesión"
+      onClick={() => {
+        localStorage.removeItem('usuarioEon');
+        window.dispatchEvent(new Event('usuarioEonActualizado'));
+        window.location.href = '/'; 
+      }}
+      style={{ color: '#e74c3c' }} 
+    >
+      <i className="fa-solid fa-arrow-right-from-bracket"></i>
+    </button>
+  </div>
         ) : (
           <>
             <Link to="/iniciar-sesion" className="Inicio">

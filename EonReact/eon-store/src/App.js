@@ -14,6 +14,7 @@ import RegistroComprador from './pages/RegistroComprador';
 import './App.css';
 import PanelComprador from './pages/panelComprador';
 import PanelVendedor from './pages/PanelVendedor';
+import Favoritos from './pages/Favoritos';
 
 function App() {
   return (
@@ -77,6 +78,21 @@ function App() {
     <main style={{ flex: 1 }}><PanelVendedor /></main>
   </div>
 } />
+
+        <Route path="/favoritos" element={
+          <div className="App" style={{
+            display: 'flex',
+            flexDirection: 'column',
+            minHeight: '100vh',
+            backgroundColor: '#121212'
+            }}>
+              <Header />
+              <main style={{ flex: 1 }}>
+                <Favoritos />
+                </main>
+                <Footer />
+                </div>
+          } />
         <Route path="/elegir-registro" element={<ElegirRegistro />} />
         <Route path="/registro" element={<ElegirRegistro />} />
         <Route path="/registro-vendedor" element={<RegistroVendedor />} />

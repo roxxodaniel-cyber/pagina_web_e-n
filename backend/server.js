@@ -26,7 +26,7 @@ app.post("/api/registro", async (req, res) => {
             return res.status(400).json({ error: "El correo ya está registrado" });
         }
 
-      
+    
         const nuevoId = db.users.length > 0 ? Math.max(...db.users.map(u => u.id_usuario)) + 1 : 1;
         const passwordHash = await bcrypt.hash(contrasena, 10);
 

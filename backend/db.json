@@ -36,6 +36,7 @@
       "correo": "Chapst@gmail.com",
       "contrasena": "$2b$10$6DsV57/x2SYrl9ajA83cl.vOQ42ppNIIFl2.Ple8v6qv0Hec6xO/6",
       "fecha_registro": "2026-12-03T01:51:10.625Z",
+      "id_rol": 3,
       "activo": true,
       "imagen": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzI1NjNlYiIvPjx0ZXh0IHg9IjUwIiB5PSI2MiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPko8L3RleHQ+PC9zdmc+"
     },
@@ -45,6 +46,7 @@
       "correo": "Danian22t@gmail.com",
       "contrasena": "$2b$10$Taxn5Z1V75JG/Gd7fjldd.K70z/h3KqmQKuf/Dp9lqYVouRMZZo9q",
       "fecha_registro": "2026-12-03T01:56:17.237Z",
+      "id_rol": 3,
       "activo": true,
       "imagen": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzA1OTY2OSIvPjx0ZXh0IHg9IjUwIiB5PSI2MiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlA8L3RleHQ+PC9zdmc+"
     },
@@ -54,6 +56,7 @@
       "correo": "Dayanita@gamail.com",
       "contrasena": "$2b$10$lHm.EaxMl/NRM9cz9Fs36upvvHRE15oano5m75ulokHDjX/un0kvi",
       "fecha_registro": "2026-12-03T02:28:14.020Z",
+      "id_rol": 3,
       "activo": true,
       "imagen": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iI2Q5NzcwNiIvPjx0ZXh0IHg9IjUwIiB5PSI2MiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkQ8L3RleHQ+PC9zdmc+"
     },
@@ -66,16 +69,6 @@
       "id_rol": 3,
       "activo": true,
       "imagen": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzBkOTQ4OCIvPjx0ZXh0IHg9IjUwIiB5PSI2MiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkQ8L3RleHQ+PC9zdmc+"
-    },
-    {
-      "id_usuario": 8,
-      "nombre": "Sandra",
-      "correo": "Sandra_q12@gmail.com",
-      "contrasena": "$2b$10$0do3OSUlp4ySWRhHUN1hXehtwH0sKqsXrjaaHm.PLHdYp2wjLS3D2",
-      "fecha_registro": "2026-12-03T03:01:35.917Z",
-      "id_rol": 3,
-      "activo": true,
-      "imagen": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iI2RjMjYyNiIvPjx0ZXh0IHg9IjUwIiB5PSI2MiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlM8L3RleHQ+PC9zdmc+"
     },
     {
       "id_usuario": 8,
@@ -113,6 +106,7 @@
       "correo": "Dannnaiia@gmail.com",
       "contrasena": "$2a$10$dPRRXZ3NsF2c.ftm4DDsqexgo2UoLtb1/dbwXRBcY.vAA/5vrNWNG",
       "fecha_registro": "2026-12-07T02:53:51.858Z",
+      "id_rol": 3,
       "activo": true,
       "imagen": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIj48cmVjdCB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgZmlsbD0iI2UxMWQ0OCIvPjx0ZXh0IHg9IjUwIiB5PSI2MiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDAiIGZpbGw9IiNmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkQ8L3RleHQ+PC9zdmc+"
     },
@@ -187,7 +181,7 @@
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48cmVjdCB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgcng9IjI0IiBmaWxsPSIjMTQ1MzJkIi8+PHRleHQgeD0iNjAiIHk9IjY4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiIgZmlsbD0iIzRhZGU4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U0Y8L3RleHQ+PC9zdmc+"
     },
     {
-      "id_vendedor": 1,
+      "id_vendedor": 3,
       "id_usuario": 2,
       "nombre_emprendimiento": "Estética Eón María",
       "telefono": "+573001112233",
@@ -196,11 +190,15 @@
     {
       "id_vendedor": 4,
       "id_usuario": 12,
+      "nombre_emprendimiento": "Moda Urbana Daniel",
+      "telefono": "+573104445566",
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48cmVjdCB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgcng9IjI0IiBmaWxsPSIjMzM0MTU1Ii8+PHRleHQgeD0iNjAiIHk9IjY4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiIgZmlsbD0iI2UydThmMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+VjQ8L3RleHQ+PC9zdmc+"
     },
     {
       "id_vendedor": 5,
       "id_usuario": 14,
+      "nombre_emprendimiento": "Roxxo Atelier Bogotá",
+      "telefono": "+573157778899",
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIj48cmVjdCB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgcng9IjI0IiBmaWxsPSIjMzM0MTU1Ii8+PHRleHQgeD0iNjAiIHk9IjY4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIzMiIgZmlsbD0iI2UydThmMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+VjU8L3RleHQ+PC9zdmc+"
     }
   ],
@@ -216,19 +214,74 @@
       "apellido": "Rodríguez"
     },
     {
-      "id_comprador": 1,
+      "id_comprador": 3,
       "id_usuario": 3,
       "apellido": "Gómez"
     },
     {
       "id_comprador": 4,
       "id_usuario": 13,
-      "apellido": "hugo"
+      "apellido": "Hugo"
     },
     {
       "id_comprador": 5,
       "id_usuario": 15,
-      "apellido": "rozo"
+      "apellido": "Rozo"
+    },
+    {
+      "id_comprador": 6,
+      "id_usuario": 1,
+      "apellido": "Principal"
+    },
+    {
+      "id_comprador": 7,
+      "id_usuario": 4,
+      "apellido": "Pérez"
+    },
+    {
+      "id_comprador": 8,
+      "id_usuario": 5,
+      "apellido": "Ramírez"
+    },
+    {
+      "id_comprador": 9,
+      "id_usuario": 6,
+      "apellido": "Torres"
+    },
+    {
+      "id_comprador": 10,
+      "id_usuario": 7,
+      "apellido": "Roa"
+    },
+    {
+      "id_comprador": 11,
+      "id_usuario": 8,
+      "apellido": "Quintero"
+    },
+    {
+      "id_comprador": 12,
+      "id_usuario": 9,
+      "apellido": "Moreno"
+    },
+    {
+      "id_comprador": 13,
+      "id_usuario": 10,
+      "apellido": "Camargo"
+    },
+    {
+      "id_comprador": 14,
+      "id_usuario": 11,
+      "apellido": "Suárez"
+    },
+    {
+      "id_comprador": 15,
+      "id_usuario": 12,
+      "apellido": "Vargas"
+    },
+    {
+      "id_comprador": 16,
+      "id_usuario": 14,
+      "apellido": "Barreto"
     }
   ],
   "historial_pagos": [
@@ -236,7 +289,7 @@
       "id_historial": 1,
       "id_pedido": 1,
       "id_metodo": 1,
-      "monto_pagado": 539.99,
+      "monto_pagado": 305.97,
       "fecha_pago": "2026-11-29 11:11:30",
       "estado_pago": "Aprobado"
     },
@@ -244,8 +297,120 @@
       "id_historial": 2,
       "id_pedido": 2,
       "id_metodo": 2,
-      "monto_pagado": 389.5,
+      "monto_pagado": 165.0,
       "fecha_pago": "2026-12-01 17:01:40",
+      "estado_pago": "Aprobado"
+    },
+    {
+      "id_historial": 3,
+      "id_pedido": 3,
+      "id_metodo": 1,
+      "monto_pagado": 254.99,
+      "fecha_pago": "2026-12-03 10:16:00",
+      "estado_pago": "Aprobado"
+    },
+    {
+      "id_historial": 4,
+      "id_pedido": 4,
+      "id_metodo": 2,
+      "monto_pagado": 228.0,
+      "fecha_pago": "2026-12-03 14:21:00",
+      "estado_pago": "Aprobado"
+    },
+    {
+      "id_historial": 5,
+      "id_pedido": 5,
+      "id_metodo": 3,
+      "monto_pagado": 180.5,
+      "fecha_pago": "2026-12-04 09:02:00",
+      "estado_pago": "Aprobado"
+    },
+    {
+      "id_historial": 6,
+      "id_pedido": 6,
+      "id_metodo": 1,
+      "monto_pagado": 236.0,
+      "fecha_pago": "2026-12-04 16:46:00",
+      "estado_pago": "Aprobado"
+    },
+    {
+      "id_historial": 7,
+      "id_pedido": 7,
+      "id_metodo": 2,
+      "monto_pagado": 227.99,
+      "fecha_pago": "2026-12-05 11:32:00",
+      "estado_pago": "Aprobado"
+    },
+    {
+      "id_historial": 8,
+      "id_pedido": 8,
+      "id_metodo": 1,
+      "monto_pagado": 254.5,
+      "fecha_pago": "2026-12-05 18:12:00",
+      "estado_pago": "Aprobado"
+    },
+    {
+      "id_historial": 9,
+      "id_pedido": 9,
+      "id_metodo": 2,
+      "monto_pagado": 228.0,
+      "fecha_pago": "2026-12-06 12:05:00",
+      "estado_pago": "Aprobado"
+    },
+    {
+      "id_historial": 10,
+      "id_pedido": 10,
+      "id_metodo": 1,
+      "monto_pagado": 203.9,
+      "fecha_pago": "2026-12-06 19:22:00",
+      "estado_pago": "Aprobado"
+    },
+    {
+      "id_historial": 11,
+      "id_pedido": 11,
+      "id_metodo": 3,
+      "monto_pagado": 224.0,
+      "fecha_pago": "2026-12-07 08:35:00",
+      "estado_pago": "Aprobado"
+    },
+    {
+      "id_historial": 12,
+      "id_pedido": 12,
+      "id_metodo": 1,
+      "monto_pagado": 327.0,
+      "fecha_pago": "2026-12-07 11:15:00",
+      "estado_pago": "Aprobado"
+    },
+    {
+      "id_historial": 13,
+      "id_pedido": 13,
+      "id_metodo": 2,
+      "monto_pagado": 195.5,
+      "fecha_pago": "2026-12-07 15:42:00",
+      "estado_pago": "Aprobado"
+    },
+    {
+      "id_historial": 14,
+      "id_pedido": 14,
+      "id_metodo": 1,
+      "monto_pagado": 267.98,
+      "fecha_pago": "2026-12-07 18:05:00",
+      "estado_pago": "Aprobado"
+    },
+    {
+      "id_historial": 15,
+      "id_pedido": 15,
+      "id_metodo": 2,
+      "monto_pagado": 292.99,
+      "fecha_pago": "2026-12-08 09:50:00",
+      "estado_pago": "Aprobado"
+    },
+    {
+      "id_historial": 16,
+      "id_pedido": 16,
+      "id_metodo": 1,
+      "monto_pagado": 250.5,
+      "fecha_pago": "2026-12-08 14:25:00",
       "estado_pago": "Aprobado"
     }
   ],
@@ -302,14 +467,116 @@
     {
       "id_inventario": 2,
       "id_producto": 2,
-      "stock": 18,
-      "ubicacion_bodega": "Bodega Central - Pasillo C3"
+      "stock": 32,
+      "ubicacion_bodega": "Bodega Norte - Pasillo A2"
     },
     {
       "id_inventario": 3,
       "id_producto": 3,
+      "stock": 28,
+      "ubicacion_bodega": "Bodega Central - Pasillo B1"
+    },
+    {
+      "id_inventario": 4,
+      "id_producto": 4,
+      "stock": 20,
+      "ubicacion_bodega": "Bodega Central - Pasillo B2"
+    },
+    {
+      "id_inventario": 5,
+      "id_producto": 5,
+      "stock": 40,
+      "ubicacion_bodega": "Bodega Sur - Pasillo C1"
+    },
+    {
+      "id_inventario": 6,
+      "id_producto": 6,
+      "stock": 25,
+      "ubicacion_bodega": "Bodega Sur - Pasillo C2"
+    },
+    {
+      "id_inventario": 7,
+      "id_producto": 7,
+      "stock": 35,
+      "ubicacion_bodega": "Bodega Norte - Pasillo C3"
+    },
+    {
+      "id_inventario": 8,
+      "id_producto": 8,
+      "stock": 22,
+      "ubicacion_bodega": "Bodega Central - Pasillo C4"
+    },
+    {
+      "id_inventario": 9,
+      "id_producto": 9,
+      "stock": 18,
+      "ubicacion_bodega": "Bodega Norte - Pasillo D1"
+    },
+    {
+      "id_inventario": 10,
+      "id_producto": 10,
+      "stock": 24,
+      "ubicacion_bodega": "Bodega Central - Pasillo D2"
+    },
+    {
+      "id_inventario": 11,
+      "id_producto": 11,
       "stock": 30,
-      "ubicacion_bodega": "Bodega Sur - Pasillo D2"
+      "ubicacion_bodega": "Bodega Sur - Pasillo D3"
+    },
+    {
+      "id_inventario": 12,
+      "id_producto": 12,
+      "stock": 19,
+      "ubicacion_bodega": "Bodega Norte - Pasillo E1"
+    },
+    {
+      "id_inventario": 13,
+      "id_producto": 13,
+      "stock": 15,
+      "ubicacion_bodega": "Bodega Central - Pasillo E2"
+    },
+    {
+      "id_inventario": 14,
+      "id_producto": 14,
+      "stock": 27,
+      "ubicacion_bodega": "Bodega Sur - Pasillo E3"
+    },
+    {
+      "id_inventario": 15,
+      "id_producto": 15,
+      "stock": 50,
+      "ubicacion_bodega": "Bodega Norte - Pasillo F1"
+    },
+    {
+      "id_inventario": 16,
+      "id_producto": 16,
+      "stock": 42,
+      "ubicacion_bodega": "Bodega Central - Pasillo F2"
+    },
+    {
+      "id_inventario": 17,
+      "id_producto": 17,
+      "stock": 36,
+      "ubicacion_bodega": "Bodega Sur - Pasillo F3"
+    },
+    {
+      "id_inventario": 18,
+      "id_producto": 18,
+      "stock": 29,
+      "ubicacion_bodega": "Bodega Norte - Pasillo G1"
+    },
+    {
+      "id_inventario": 19,
+      "id_producto": 19,
+      "stock": 14,
+      "ubicacion_bodega": "Bodega Central - Pasillo G2"
+    },
+    {
+      "id_inventario": 20,
+      "id_producto": 20,
+      "stock": 21,
+      "ubicacion_bodega": "Bodega Sur - Pasillo G3"
     }
   ],
   "categoria": [
@@ -364,6 +631,104 @@
       "empresa_envio": "Coordinadora",
       "numero_guia": "GUIA-123456789",
       "estado_envio": "En tránsito"
+    },
+    {
+      "id_envio": 3,
+      "id_pedido": 3,
+      "empresa_envio": "Inter Rapidísimo",
+      "numero_guia": "GUIA-300400501",
+      "estado_envio": "Entregado"
+    },
+    {
+      "id_envio": 4,
+      "id_pedido": 4,
+      "empresa_envio": "Servientrega",
+      "numero_guia": "GUIA-300400502",
+      "estado_envio": "En tránsito"
+    },
+    {
+      "id_envio": 5,
+      "id_pedido": 5,
+      "empresa_envio": "Envía",
+      "numero_guia": "GUIA-300400503",
+      "estado_envio": "Entregado"
+    },
+    {
+      "id_envio": 6,
+      "id_pedido": 6,
+      "empresa_envio": "Coordinadora",
+      "numero_guia": "GUIA-300400504",
+      "estado_envio": "Entregado"
+    },
+    {
+      "id_envio": 7,
+      "id_pedido": 7,
+      "empresa_envio": "Servientrega",
+      "numero_guia": "GUIA-300400505",
+      "estado_envio": "En tránsito"
+    },
+    {
+      "id_envio": 8,
+      "id_pedido": 8,
+      "empresa_envio": "Inter Rapidísimo",
+      "numero_guia": "GUIA-300400506",
+      "estado_envio": "Entregado"
+    },
+    {
+      "id_envio": 9,
+      "id_pedido": 9,
+      "empresa_envio": "Envía",
+      "numero_guia": "GUIA-300400507",
+      "estado_envio": "En tránsito"
+    },
+    {
+      "id_envio": 10,
+      "id_pedido": 10,
+      "empresa_envio": "Servientrega",
+      "numero_guia": "GUIA-300400508",
+      "estado_envio": "Entregado"
+    },
+    {
+      "id_envio": 11,
+      "id_pedido": 11,
+      "empresa_envio": "Coordinadora",
+      "numero_guia": "GUIA-300400509",
+      "estado_envio": "Entregado"
+    },
+    {
+      "id_envio": 12,
+      "id_pedido": 12,
+      "empresa_envio": "Inter Rapidísimo",
+      "numero_guia": "GUIA-300400510",
+      "estado_envio": "En tránsito"
+    },
+    {
+      "id_envio": 13,
+      "id_pedido": 13,
+      "empresa_envio": "Servientrega",
+      "numero_guia": "GUIA-300400511",
+      "estado_envio": "Entregado"
+    },
+    {
+      "id_envio": 14,
+      "id_pedido": 14,
+      "empresa_envio": "Envía",
+      "numero_guia": "GUIA-300400512",
+      "estado_envio": "En tránsito"
+    },
+    {
+      "id_envio": 15,
+      "id_pedido": 15,
+      "empresa_envio": "Coordinadora",
+      "numero_guia": "GUIA-300400513",
+      "estado_envio": "Entregado"
+    },
+    {
+      "id_envio": 16,
+      "id_pedido": 16,
+      "empresa_envio": "Servientrega",
+      "numero_guia": "GUIA-300400514",
+      "estado_envio": "En tránsito"
     }
   ],
   "valoracion": [
@@ -372,7 +737,7 @@
       "id_comprador": 2,
       "id_producto": 1,
       "calificacion": 5,
-      "comentario": "Excelente sonido y la batería dura muchísimo.",
+      "comentario": "Excelente calidad de algodón y muy cómoda.",
       "fecha": "2026-11-30 15:40:00"
     },
     {
@@ -380,7 +745,7 @@
       "id_comprador": 2,
       "id_producto": 3,
       "calificacion": 4,
-      "comentario": "Muy prácticas para entrenar en casa, buen agarre.",
+      "comentario": "Muy buen corte y tela fresca.",
       "fecha": "2026-12-01 08:20:00"
     }
   ],
@@ -408,7 +773,7 @@
       "id_vendedor": 4,
       "nombre_producto": "Polo Clásico Piqué Azul Marino",
       "descripcion": "Camiseta tipo polo con cuello tejido, dos botones frontales y bordado minimalista en el pecho.",
-      "precio": 78,
+      "precio": 78.0,
       "id_categoria": 1,
       "imagen": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgcng9IjIwIiBmaWxsPSIjZThmMWZmIi8+PHBhdGggZD0iTTU1LDYwIEw3OCw0NSBMMTIyLDQ1IEwxNDUsNjAgTDE2NSw4NSBMMTQwLDEwMCBMMTMwLDg1IEwxMzAsMTYwIEw3MCwxNjAgTDcwLDg1IEw2MCwxMDAgTDM1LDg1IFoiIGZpbGw9IiMxZTNkOGEiLz48L3N2Zz4="
     },
@@ -417,7 +782,7 @@
       "id_vendedor": 5,
       "nombre_producto": "Blusa Fluida Manga Larga",
       "descripcion": "Blusa ligera en tela viscosa con caída elegante y puños abotonados.",
-      "precio": 85,
+      "precio": 85.0,
       "id_categoria": 1,
       "imagen": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgcng9IjIwIiBmaWxsPSIjNWUwNzI0Ii8+PHBhdGggZD0iTTU1LDYwIEw3OCw0NSBMMTIyLDQ1IEwxNDUsNjAgTDE2NSw4NSBMMTQwLDEwMCBMMTMwLDg1IEwxMzAsMTYwIEw3MCwxNjAgTDcwLDg1IEw2MCwxMDAgTDM1LDg1IFoiIGZpbGw9IiNmYmNmZTgiLz48L3N2Zz4="
     },
@@ -453,7 +818,7 @@
       "id_vendedor": 5,
       "nombre_producto": "Jean Wide Leg Tiro Alto",
       "descripcion": "Jean de pierna ancha y tiro alto en tono azul claro lavado, ideal para looks casuales.",
-      "precio": 142,
+      "precio": 142.0,
       "id_categoria": 2,
       "imagen": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgcng9IjIwIiBmaWxsPSIjMTcyNTU0Ii8+PHBhdGggZD0iTTY1LDQwIEwxMzUsNDAgTDE1MCwxNzAgTDExMCwxNzAgTDEwMCw5NSBMOTAsMTcwIEw1MCwxNzAgWiIgZmlsbD0iIzkzYzVmZCIvPjwvc3ZnPg=="
     },
@@ -462,7 +827,7 @@
       "id_vendedor": 1,
       "nombre_producto": "Chaqueta Denim Clásica",
       "descripcion": "Chaqueta vaquera atemporal con botones metálicos, bolsillos en el pecho y ajuste cómodo.",
-      "precio": 165,
+      "precio": 165.0,
       "id_categoria": 3,
       "imagen": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgcng9IjIwIiBmaWxsPSIjMGYxNzJhIi8+PHBhdGggZD0iTTUwLDU1IEw3NSw0MCBMMTI1LDQwIEwxNTAsNTUgTDE2MCwxMzUgTDEzNSwxMzUgTDEyNSw3NSBMMTI1LDE2NSBMNzUsMTY1IEw3NSw3NSBMNjUsMTM1IEw0MCwxMzUgWiIgZmlsbD0iIzNiODJmNiIvPjwvc3ZnPg=="
     },
@@ -480,7 +845,7 @@
       "id_vendedor": 4,
       "nombre_producto": "Hoodie Capucha Pesado Negro",
       "descripcion": "Sudadera con capucha forrada, bolsillo tipo canguro y tejido grueso ideal para clima frío.",
-      "precio": 118,
+      "precio": 118.0,
       "id_categoria": 3,
       "imagen": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgcng9IjIwIiBmaWxsPSIjMzM0MTU1Ii8+PHBhdGggZD0iTTUwLDU1IEw3NSw0MCBMMTI1LDQwIEwxNTAsNTUgTDE2MCwxMzUgTDEzNSwxMzUgTDEyNSw3NSBMMTI1LDE2NSBMNzUsMTY1IEw3NSw3NSBMNjUsMTM1IEw0MCwxMzUgWiIgZmlsbD0iIzA5MGIxNCIvPjwvc3ZnPg=="
     },
@@ -489,7 +854,7 @@
       "id_vendedor": 5,
       "nombre_producto": "Vestido Midi Floral de Verano",
       "descripcion": "Vestido fresco de largo medio con estampado botánico, tirantes ajustables y cintura elástica.",
-      "precio": 132,
+      "precio": 132.0,
       "id_categoria": 4,
       "imagen": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgcng9IjIwIiBmaWxsPSIjNTAwNzI0Ii8+PHBhdGggZD0iTTgwLDQwIEwxMjAsNDAgTDExNSw4MCBMMTQ1LDE2NSBMNTUsMTY1IEw4NSw4MCBaIiBmaWxsPSIjZjQ3MmI2Ii8+PC9zdmc+"
     },
@@ -507,7 +872,7 @@
       "id_vendedor": 5,
       "nombre_producto": "Falda Plisada Satín Champagne",
       "descripcion": "Falda midi de acabado satinado con pliegues finos y cintura elástica oculta de alta comodidad.",
-      "precio": 96,
+      "precio": 96.0,
       "id_categoria": 4,
       "imagen": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgcng9IjIwIiBmaWxsPSIjNDUxYTAzIi8+PHBhdGggZD0iTTc1LDU1IEwxMjUsNTUgTDE0NSwxNTUgTDU1LDE1NSBaIiBmaWxsPSIjZmRlNjhhIi8+PC9zdmc+"
     },
@@ -516,7 +881,7 @@
       "id_vendedor": 2,
       "nombre_producto": "Leggings Deportivos Compresión Alta",
       "descripcion": "Mallas deportivas de tiro alto sin costuras frontales, tejido opaco de secado rápido.",
-      "precio": 92,
+      "precio": 92.0,
       "id_categoria": 5,
       "imagen": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgcng9IjIwIiBmaWxsPSIjMDY0ZTNjIi8+PHBhdGggZD0iTTcwLDQwIEwxMzAsNDAgTDEzNSwxNzAgTDExMCwxNzAgTDEwMCw5MCBMOTAsMTcwIEw2NSwxNzAgWiIgZmlsbD0iIzEwYjk4MSIvPjwvc3ZnPg=="
     },
@@ -525,7 +890,7 @@
       "id_vendedor": 2,
       "nombre_producto": "Camiseta Deportiva Dry-Fit",
       "descripcion": "Camiseta ultraligera microperforada que controla la humedad durante entrenamientos intensos.",
-      "precio": 58,
+      "precio": 58.0,
       "id_categoria": 5,
       "imagen": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgcng9IjIwIiBmaWxsPSIjMGYxNzJhIi8+PHBhdGggZD0iTTU1LDYwIEw3OCw0NSBMMTIyLDQ1IEwxNDUsNjAgTDE2NSw4NSBMMTQwLDEwMCBMMTMwLDg1IEwxMzAsMTYwIEw3MCwxNjAgTDcwLDg1IEw2MCwxMDAgTDM1LDg1IFoiIGZpbGw9IiMyMmM1NWUiLz48L3N2Zz4="
     },
@@ -543,7 +908,7 @@
       "id_vendedor": 4,
       "nombre_producto": "Camisa Oxford Blanca Slim",
       "descripcion": "Camisa formal de manga larga en algodón Oxford con cuello abotonado y corte entallado.",
-      "precio": 112,
+      "precio": 112.0,
       "id_categoria": 6,
       "imagen": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgcng9IjIwIiBmaWxsPSIjMWUyOTNiIi8+PHBhdGggZD0iTTU1LDYwIEw3OCw0NSBMMTIyLDQ1IEwxNDUsNjAgTDE2MCwxNDAgTDEzOCwxNDAgTDEzMCw4MCBMMTMwLDE2NSBMNzAsMTY1IEw3MCw4MCBMNjIsMTQwIEw0MCwxNDAgWiIgZmlsbD0iI2ZmZmZmZiIvPjwvc3ZnPg=="
     },
@@ -552,7 +917,7 @@
       "id_vendedor": 1,
       "nombre_producto": "Blazer Estructurado Negro",
       "descripcion": "Saco sastre de un botón con solapa clásica, forro interno satinado y bolsillos de ribete.",
-      "precio": 215,
+      "precio": 215.0,
       "id_categoria": 6,
       "imagen": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgcng9IjIwIiBmaWxsPSIjMzc0MTUxIi8+PHBhdGggZD0iTTUwLDU1IEw3NSw0MCBMMTI1LDQwIEwxNTAsNTUgTDE2MCwxMzUgTDEzNSwxMzUgTDEyNSw3NSBMMTI1LDE2NSBMNzUsMTY1IEw3NSw3NSBMNjUsMTM1IEw0MCwxMzUgWiIgZmlsbD0iIzExMTgyNyIvPjwvc3ZnPg=="
     },
@@ -568,17 +933,131 @@
   ],
   "facturas": [
     {
+      "id": 1,
       "id_factura": 1,
       "id_pedido": 1,
       "fecha_emision": "2026-11-29 11:12:00",
-      "monto_total": 539.99,
+      "monto_total": 305.97,
       "codigo_qr": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSI1MCIgeT0iMTAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAwMCIvPjxyZWN0IHg9IjEwIiB5PSI1MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDAwIi8+PHJlY3QgeD0iNDAiIHk9IjQwIiB3aWR0aD0iMTUiIGhlaWdodD0iMTUiIGZpbGw9IiMwMDAiLz48L3N2Zz4="
     },
     {
+      "id": 2,
       "id_factura": 2,
       "id_pedido": 2,
       "fecha_emision": "2026-12-01 17:02:15",
-      "monto_total": 389.5,
+      "monto_total": 165.0,
+      "codigo_qr": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSI1MCIgeT0iMTAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAwMCIvPjxyZWN0IHg9IjEwIiB5PSI1MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDAwIi8+PHJlY3QgeD0iNDUiIHk9IjQ1IiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48L3N2Zz4="
+    },
+    {
+      "id": 3,
+      "id_factura": 3,
+      "id_pedido": 3,
+      "fecha_emision": "2026-12-03 10:17:00",
+      "monto_total": 254.99,
+      "codigo_qr": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSI1MCIgeT0iMTAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAwMCIvPjxyZWN0IHg9IjEwIiB5PSI1MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDAwIi8+PHJlY3QgeD0iNDAiIHk9IjQwIiB3aWR0aD0iMTUiIGhlaWdodD0iMTUiIGZpbGw9IiMwMDAiLz48L3N2Zz4="
+    },
+    {
+      "id": 4,
+      "id_factura": 4,
+      "id_pedido": 4,
+      "fecha_emision": "2026-12-03 14:22:00",
+      "monto_total": 228.0,
+      "codigo_qr": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSI1MCIgeT0iMTAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAwMCIvPjxyZWN0IHg9IjEwIiB5PSI1MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDAwIi8+PHJlY3QgeD0iNDUiIHk9IjQ1IiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48L3N2Zz4="
+    },
+    {
+      "id": 5,
+      "id_factura": 5,
+      "id_pedido": 5,
+      "fecha_emision": "2026-12-04 09:03:00",
+      "monto_total": 180.5,
+      "codigo_qr": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSI1MCIgeT0iMTAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAwMCIvPjxyZWN0IHg9IjEwIiB5PSI1MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDAwIi8+PHJlY3QgeD0iNDAiIHk9IjQwIiB3aWR0aD0iMTUiIGhlaWdodD0iMTUiIGZpbGw9IiMwMDAiLz48L3N2Zz4="
+    },
+    {
+      "id": 6,
+      "id_factura": 6,
+      "id_pedido": 6,
+      "fecha_emision": "2026-12-04 16:47:00",
+      "monto_total": 236.0,
+      "codigo_qr": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSI1MCIgeT0iMTAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAwMCIvPjxyZWN0IHg9IjEwIiB5PSI1MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDAwIi8+PHJlY3QgeD0iNDUiIHk9IjQ1IiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48L3N2Zz4="
+    },
+    {
+      "id": 7,
+      "id_factura": 7,
+      "id_pedido": 7,
+      "fecha_emision": "2026-12-05 11:33:00",
+      "monto_total": 227.99,
+      "codigo_qr": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSI1MCIgeT0iMTAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAwMCIvPjxyZWN0IHg9IjEwIiB5PSI1MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDAwIi8+PHJlY3QgeD0iNDAiIHk9IjQwIiB3aWR0aD0iMTUiIGhlaWdodD0iMTUiIGZpbGw9IiMwMDAiLz48L3N2Zz4="
+    },
+    {
+      "id": 8,
+      "id_factura": 8,
+      "id_pedido": 8,
+      "fecha_emision": "2026-12-05 18:13:00",
+      "monto_total": 254.5,
+      "codigo_qr": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSI1MCIgeT0iMTAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAwMCIvPjxyZWN0IHg9IjEwIiB5PSI1MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDAwIi8+PHJlY3QgeD0iNDUiIHk9IjQ1IiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48L3N2Zz4="
+    },
+    {
+      "id": 9,
+      "id_factura": 9,
+      "id_pedido": 9,
+      "fecha_emision": "2026-12-06 12:06:00",
+      "monto_total": 228.0,
+      "codigo_qr": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSI1MCIgeT0iMTAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAwMCIvPjxyZWN0IHg9IjEwIiB5PSI1MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDAwIi8+PHJlY3QgeD0iNDAiIHk9IjQwIiB3aWR0aD0iMTUiIGhlaWdodD0iMTUiIGZpbGw9IiMwMDAiLz48L3N2Zz4="
+    },
+    {
+      "id": 10,
+      "id_factura": 10,
+      "id_pedido": 10,
+      "fecha_emision": "2026-12-06 19:23:00",
+      "monto_total": 203.9,
+      "codigo_qr": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSI1MCIgeT0iMTAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAwMCIvPjxyZWN0IHg9IjEwIiB5PSI1MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDAwIi8+PHJlY3QgeD0iNDUiIHk9IjQ1IiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48L3N2Zz4="
+    },
+    {
+      "id": 11,
+      "id_factura": 11,
+      "id_pedido": 11,
+      "fecha_emision": "2026-12-07 08:36:00",
+      "monto_total": 224.0,
+      "codigo_qr": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSI1MCIgeT0iMTAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAwMCIvPjxyZWN0IHg9IjEwIiB5PSI1MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDAwIi8+PHJlY3QgeD0iNDAiIHk9IjQwIiB3aWR0aD0iMTUiIGhlaWdodD0iMTUiIGZpbGw9IiMwMDAiLz48L3N2Zz4="
+    },
+    {
+      "id": 12,
+      "id_factura": 12,
+      "id_pedido": 12,
+      "fecha_emision": "2026-12-07 11:16:00",
+      "monto_total": 327.0,
+      "codigo_qr": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSI1MCIgeT0iMTAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAwMCIvPjxyZWN0IHg9IjEwIiB5PSI1MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDAwIi8+PHJlY3QgeD0iNDUiIHk9IjQ1IiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48L3N2Zz4="
+    },
+    {
+      "id": 13,
+      "id_factura": 13,
+      "id_pedido": 13,
+      "fecha_emision": "2026-12-07 15:43:00",
+      "monto_total": 195.5,
+      "codigo_qr": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSI1MCIgeT0iMTAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAwMCIvPjxyZWN0IHg9IjEwIiB5PSI1MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDAwIi8+PHJlY3QgeD0iNDAiIHk9IjQwIiB3aWR0aD0iMTUiIGhlaWdodD0iMTUiIGZpbGw9IiMwMDAiLz48L3N2Zz4="
+    },
+    {
+      "id": 14,
+      "id_factura": 14,
+      "id_pedido": 14,
+      "fecha_emision": "2026-12-07 18:06:00",
+      "monto_total": 267.98,
+      "codigo_qr": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSI1MCIgeT0iMTAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAwMCIvPjxyZWN0IHg9IjEwIiB5PSI1MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDAwIi8+PHJlY3QgeD0iNDUiIHk9IjQ1IiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48L3N2Zz4="
+    },
+    {
+      "id": 15,
+      "id_factura": 15,
+      "id_pedido": 15,
+      "fecha_emision": "2026-12-08 09:51:00",
+      "monto_total": 292.99,
+      "codigo_qr": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSI1MCIgeT0iMTAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAwMCIvPjxyZWN0IHg9IjEwIiB5PSI1MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDAwIi8+PHJlY3QgeD0iNDAiIHk9IjQwIiB3aWR0aD0iMTUiIGhlaWdodD0iMTUiIGZpbGw9IiMwMDAiLz48L3N2Zz4="
+    },
+    {
+      "id": 16,
+      "id_factura": 16,
+      "id_pedido": 16,
+      "fecha_emision": "2026-12-08 14:26:00",
+      "monto_total": 250.5,
       "codigo_qr": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCI+PHJlY3Qgd2lkdGg9IjgwIiBoZWlnaHQ9IjgwIiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMTAiIHk9IjEwIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSI1MCIgeT0iMTAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAwMCIvPjxyZWN0IHg9IjEwIiB5PSI1MCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjMDAwIi8+PHJlY3QgeD0iNDUiIHk9IjQ1IiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiMwMDAiLz48L3N2Zz4="
     }
   ],
@@ -608,7 +1087,7 @@
       "pais": "Colombia"
     },
     {
-      "id_direccion": 1,
+      "id_direccion": 4,
       "id_usuario": 2,
       "calle": "Calle 85 # 15-40, Local 201",
       "ciudad": "Bogotá",
@@ -616,7 +1095,7 @@
       "pais": "Colombia"
     },
     {
-      "id_direccion": 2,
+      "id_direccion": 5,
       "id_usuario": 3,
       "calle": "Carrera 43A # 1-50, Apto 402",
       "ciudad": "Medellín",
@@ -626,111 +1105,972 @@
     {
       "id_direccion": 6,
       "id_usuario": 12,
-      "ciudad": "Por definir",
-      "codigo_postal": "000000",
+      "calle": "Calle 127 # 19-30",
+      "ciudad": "Bogotá",
+      "codigo_postal": "110121",
       "pais": "Colombia"
     },
     {
       "id_direccion": 7,
       "id_usuario": 14,
-      "ciudad": "Por definir",
-      "codigo_postal": "000000",
+      "calle": "Carrera 15 # 93-60",
+      "ciudad": "Bogotá",
+      "codigo_postal": "110221",
+      "pais": "Colombia"
+    },
+    {
+      "id_direccion": 8,
+      "id_usuario": 4,
+      "calle": "Calle 53 # 24-15",
+      "ciudad": "Bogotá",
+      "codigo_postal": "111311",
+      "pais": "Colombia"
+    },
+    {
+      "id_direccion": 9,
+      "id_usuario": 5,
+      "calle": "Carrera 7 # 40-62",
+      "ciudad": "Bogotá",
+      "codigo_postal": "110231",
+      "pais": "Colombia"
+    },
+    {
+      "id_direccion": 10,
+      "id_usuario": 6,
+      "calle": "Avenida Suba # 115-20",
+      "ciudad": "Bogotá",
+      "codigo_postal": "111111",
+      "pais": "Colombia"
+    },
+    {
+      "id_direccion": 11,
+      "id_usuario": 7,
+      "calle": "Calle 140 # 12-45",
+      "ciudad": "Bogotá",
+      "codigo_postal": "110121",
+      "pais": "Colombia"
+    },
+    {
+      "id_direccion": 12,
+      "id_usuario": 8,
+      "calle": "Carrera 68 # 75A-50",
+      "ciudad": "Bogotá",
+      "codigo_postal": "111061",
+      "pais": "Colombia"
+    },
+    {
+      "id_direccion": 13,
+      "id_usuario": 9,
+      "calle": "Calle 26 # 69-76",
+      "ciudad": "Bogotá",
+      "codigo_postal": "111071",
+      "pais": "Colombia"
+    },
+    {
+      "id_direccion": 14,
+      "id_usuario": 10,
+      "calle": "Carrera 13 # 63-39",
+      "ciudad": "Bogotá",
+      "codigo_postal": "110231",
+      "pais": "Colombia"
+    },
+    {
+      "id_direccion": 15,
+      "id_usuario": 11,
+      "calle": "Calle 116 # 18B-25",
+      "ciudad": "Bogotá",
+      "codigo_postal": "110111",
+      "pais": "Colombia"
+    },
+    {
+      "id_direccion": 16,
+      "id_usuario": 13,
+      "calle": "Avenida Boyacá # 80-94",
+      "ciudad": "Bogotá",
+      "codigo_postal": "111061",
+      "pais": "Colombia"
+    },
+    {
+      "id_direccion": 17,
+      "id_usuario": 15,
+      "calle": "Carrera 30 # 45-03",
+      "ciudad": "Bogotá",
+      "codigo_postal": "111321",
       "pais": "Colombia"
     }
   ],
   "pedidos": [
     {
+      "id": 1,
       "id_pedido": 1,
       "id_comprador": 2,
       "fecha_pedido": "2026-11-29 11:10:00",
       "estado": "Entregado",
-      "id_direccion": 1,
-      "total": 539.99
+      "id_direccion": 3,
+      "total": 305.97
     },
     {
+      "id": 2,
       "id_pedido": 2,
       "id_comprador": 3,
       "fecha_pedido": "2026-12-01 17:00:00",
       "estado": "En camino",
+      "id_direccion": 5,
+      "total": 165.0
+    },
+    {
+      "id": 3,
+      "id_pedido": 3,
+      "id_comprador": 6,
+      "fecha_pedido": "2026-12-03 10:15:00",
+      "estado": "Entregado",
+      "id_direccion": 1,
+      "total": 254.99
+    },
+    {
+      "id": 4,
+      "id_pedido": 4,
+      "id_comprador": 1,
+      "fecha_pedido": "2026-12-03 14:20:00",
+      "estado": "En camino",
       "id_direccion": 2,
-      "total": 389.5
+      "total": 228.0
+    },
+    {
+      "id": 5,
+      "id_pedido": 5,
+      "id_comprador": 7,
+      "fecha_pedido": "2026-12-04 09:00:00",
+      "estado": "Entregado",
+      "id_direccion": 8,
+      "total": 180.5
+    },
+    {
+      "id": 6,
+      "id_pedido": 6,
+      "id_comprador": 8,
+      "fecha_pedido": "2026-12-04 16:45:00",
+      "estado": "Entregado",
+      "id_direccion": 9,
+      "total": 236.0
+    },
+    {
+      "id": 7,
+      "id_pedido": 7,
+      "id_comprador": 9,
+      "fecha_pedido": "2026-12-05 11:30:00",
+      "estado": "En camino",
+      "id_direccion": 10,
+      "total": 227.99
+    },
+    {
+      "id": 8,
+      "id_pedido": 8,
+      "id_comprador": 10,
+      "fecha_pedido": "2026-12-05 18:10:00",
+      "estado": "Entregado",
+      "id_direccion": 11,
+      "total": 254.5
+    },
+    {
+      "id": 9,
+      "id_pedido": 9,
+      "id_comprador": 11,
+      "fecha_pedido": "2026-12-06 12:00:00",
+      "estado": "En camino",
+      "id_direccion": 12,
+      "total": 228.0
+    },
+    {
+      "id": 10,
+      "id_pedido": 10,
+      "id_comprador": 12,
+      "fecha_pedido": "2026-12-06 19:20:00",
+      "estado": "Entregado",
+      "id_direccion": 13,
+      "total": 203.9
+    },
+    {
+      "id": 11,
+      "id_pedido": 11,
+      "id_comprador": 13,
+      "fecha_pedido": "2026-12-07 08:30:00",
+      "estado": "Entregado",
+      "id_direccion": 14,
+      "total": 224.0
+    },
+    {
+      "id": 12,
+      "id_pedido": 12,
+      "id_comprador": 14,
+      "fecha_pedido": "2026-12-07 11:10:00",
+      "estado": "En camino",
+      "id_direccion": 15,
+      "total": 327.0
+    },
+    {
+      "id": 13,
+      "id_pedido": 13,
+      "id_comprador": 15,
+      "fecha_pedido": "2026-12-07 15:40:00",
+      "estado": "Entregado",
+      "id_direccion": 6,
+      "total": 195.5
+    },
+    {
+      "id": 14,
+      "id_pedido": 14,
+      "id_comprador": 4,
+      "fecha_pedido": "2026-12-07 18:00:00",
+      "estado": "En camino",
+      "id_direccion": 16,
+      "total": 267.98
+    },
+    {
+      "id": 15,
+      "id_pedido": 15,
+      "id_comprador": 16,
+      "fecha_pedido": "2026-12-08 09:45:00",
+      "estado": "Entregado",
+      "id_direccion": 7,
+      "total": 292.99
+    },
+    {
+      "id": 16,
+      "id_pedido": 16,
+      "id_comprador": 5,
+      "fecha_pedido": "2026-12-08 14:20:00",
+      "estado": "En camino",
+      "id_direccion": 17,
+      "total": 250.5
     }
   ],
   "detalles_pedido": [
     {
+      "id": 1,
       "id_detalle_pedido": 1,
       "id_pedido": 1,
       "id_producto": 1,
       "cantidad": 1,
-      "precio_unitario": 249.99
+      "precio_unitario": 45.99
     },
     {
+      "id": 2,
       "id_detalle_pedido": 2,
       "id_pedido": 1,
-      "id_producto": 3,
+      "id_producto": 5,
       "cantidad": 2,
-      "precio_unitario": 145
+      "precio_unitario": 129.99
     },
     {
+      "id": 3,
       "id_detalle_pedido": 3,
       "id_pedido": 2,
+      "id_producto": 9,
+      "cantidad": 1,
+      "precio_unitario": 165.0
+    },
+    {
+      "id": 4,
+      "id_detalle_pedido": 4,
+      "id_pedido": 3,
+      "id_producto": 2,
+      "cantidad": 2,
+      "precio_unitario": 62.5
+    },
+    {
+      "id": 5,
+      "id_detalle_pedido": 5,
+      "id_pedido": 3,
+      "id_producto": 5,
+      "cantidad": 1,
+      "precio_unitario": 129.99
+    },
+    {
+      "id": 6,
+      "id_detalle_pedido": 6,
+      "id_pedido": 4,
+      "id_producto": 12,
+      "cantidad": 1,
+      "precio_unitario": 132.0
+    },
+    {
+      "id": 7,
+      "id_detalle_pedido": 7,
+      "id_pedido": 4,
+      "id_producto": 14,
+      "cantidad": 1,
+      "precio_unitario": 96.0
+    },
+    {
+      "id": 8,
+      "id_detalle_pedido": 8,
+      "id_pedido": 5,
+      "id_producto": 11,
+      "cantidad": 1,
+      "precio_unitario": 118.0
+    },
+    {
+      "id": 9,
+      "id_detalle_pedido": 9,
+      "id_pedido": 5,
       "id_producto": 2,
       "cantidad": 1,
-      "precio_unitario": 389.5
+      "precio_unitario": 62.5
+    },
+    {
+      "id": 10,
+      "id_detalle_pedido": 10,
+      "id_pedido": 6,
+      "id_producto": 3,
+      "cantidad": 2,
+      "precio_unitario": 78.0
+    },
+    {
+      "id": 11,
+      "id_detalle_pedido": 11,
+      "id_pedido": 6,
+      "id_producto": 16,
+      "cantidad": 1,
+      "precio_unitario": 58.0
+    },
+    {
+      "id": 12,
+      "id_detalle_pedido": 12,
+      "id_pedido": 7,
+      "id_producto": 4,
+      "cantidad": 1,
+      "precio_unitario": 85.0
+    },
+    {
+      "id": 13,
+      "id_detalle_pedido": 13,
+      "id_pedido": 7,
+      "id_producto": 8,
+      "cantidad": 1,
+      "precio_unitario": 142.0
+    },
+    {
+      "id": 14,
+      "id_detalle_pedido": 14,
+      "id_pedido": 8,
+      "id_producto": 13,
+      "cantidad": 1,
+      "precio_unitario": 158.5
+    },
+    {
+      "id": 15,
+      "id_detalle_pedido": 15,
+      "id_pedido": 8,
+      "id_producto": 14,
+      "cantidad": 1,
+      "precio_unitario": 96.0
+    },
+    {
+      "id": 16,
+      "id_detalle_pedido": 16,
+      "id_pedido": 9,
+      "id_producto": 15,
+      "cantidad": 1,
+      "precio_unitario": 92.0
+    },
+    {
+      "id": 17,
+      "id_detalle_pedido": 17,
+      "id_pedido": 9,
+      "id_producto": 17,
+      "cantidad": 2,
+      "precio_unitario": 68.5
+    },
+    {
+      "id": 18,
+      "id_detalle_pedido": 18,
+      "id_pedido": 10,
+      "id_producto": 7,
+      "cantidad": 1,
+      "precio_unitario": 89.9
+    },
+    {
+      "id": 19,
+      "id_detalle_pedido": 19,
+      "id_pedido": 10,
+      "id_producto": 16,
+      "cantidad": 2,
+      "precio_unitario": 58.0
+    },
+    {
+      "id": 20,
+      "id_detalle_pedido": 20,
+      "id_pedido": 11,
+      "id_producto": 18,
+      "cantidad": 2,
+      "precio_unitario": 112.0
+    },
+    {
+      "id": 21,
+      "id_detalle_pedido": 21,
+      "id_pedido": 12,
+      "id_producto": 19,
+      "cantidad": 1,
+      "precio_unitario": 215.0
+    },
+    {
+      "id": 22,
+      "id_detalle_pedido": 22,
+      "id_pedido": 12,
+      "id_producto": 18,
+      "cantidad": 1,
+      "precio_unitario": 112.0
+    },
+    {
+      "id": 23,
+      "id_detalle_pedido": 23,
+      "id_pedido": 13,
+      "id_producto": 6,
+      "cantidad": 1,
+      "precio_unitario": 135.5
+    },
+    {
+      "id": 24,
+      "id_detalle_pedido": 24,
+      "id_pedido": 13,
+      "id_producto": 16,
+      "cantidad": 1,
+      "precio_unitario": 58.0
+    },
+    {
+      "id": 25,
+      "id_detalle_pedido": 25,
+      "id_pedido": 14,
+      "id_producto": 10,
+      "cantidad": 1,
+      "precio_unitario": 149.99
+    },
+    {
+      "id": 26,
+      "id_detalle_pedido": 26,
+      "id_pedido": 14,
+      "id_producto": 11,
+      "cantidad": 1,
+      "precio_unitario": 118.0
+    },
+    {
+      "id": 27,
+      "id_detalle_pedido": 27,
+      "id_pedido": 15,
+      "id_producto": 19,
+      "cantidad": 1,
+      "precio_unitario": 215.0
+    },
+    {
+      "id": 28,
+      "id_detalle_pedido": 28,
+      "id_pedido": 15,
+      "id_producto": 3,
+      "cantidad": 1,
+      "precio_unitario": 78.0
+    },
+    {
+      "id": 29,
+      "id_detalle_pedido": 29,
+      "id_pedido": 16,
+      "id_producto": 15,
+      "cantidad": 1,
+      "precio_unitario": 92.0
+    },
+    {
+      "id": 30,
+      "id_detalle_pedido": 30,
+      "id_pedido": 16,
+      "id_producto": 13,
+      "cantidad": 1,
+      "precio_unitario": 158.5
     }
   ],
   "carrito": [
     {
+      "id": 1,
       "id_carrito": 1,
       "id_comprador": 2,
       "fecha_creacion": "2026-11-28 10:05:00"
     },
     {
+      "id": 2,
       "id_carrito": 2,
-      "id_comprador": 3,
+      "id_comprador": 4,
       "fecha_creacion": "2026-12-01 16:20:45"
+    },
+    {
+      "id": 3,
+      "id_carrito": 3,
+      "id_comprador": 6,
+      "fecha_creacion": "2026-12-08 10:00:00"
+    },
+    {
+      "id": 4,
+      "id_carrito": 4,
+      "id_comprador": 1,
+      "fecha_creacion": "2026-12-08 10:05:00"
+    },
+    {
+      "id": 5,
+      "id_carrito": 5,
+      "id_comprador": 7,
+      "fecha_creacion": "2026-12-08 10:10:00"
+    },
+    {
+      "id": 6,
+      "id_carrito": 6,
+      "id_comprador": 8,
+      "fecha_creacion": "2026-12-08 10:15:00"
+    },
+    {
+      "id": 7,
+      "id_carrito": 7,
+      "id_comprador": 9,
+      "fecha_creacion": "2026-12-08 10:20:00"
+    },
+    {
+      "id": 8,
+      "id_carrito": 8,
+      "id_comprador": 10,
+      "fecha_creacion": "2026-12-08 10:25:00"
+    },
+    {
+      "id": 9,
+      "id_carrito": 9,
+      "id_comprador": 11,
+      "fecha_creacion": "2026-12-08 10:30:00"
+    },
+    {
+      "id": 10,
+      "id_carrito": 10,
+      "id_comprador": 12,
+      "fecha_creacion": "2026-12-08 10:35:00"
+    },
+    {
+      "id": 11,
+      "id_carrito": 11,
+      "id_comprador": 13,
+      "fecha_creacion": "2026-12-08 10:40:00"
+    },
+    {
+      "id": 12,
+      "id_carrito": 12,
+      "id_comprador": 14,
+      "fecha_creacion": "2026-12-08 10:45:00"
+    },
+    {
+      "id": 13,
+      "id_carrito": 13,
+      "id_comprador": 15,
+      "fecha_creacion": "2026-12-08 10:50:00"
+    },
+    {
+      "id": 14,
+      "id_carrito": 14,
+      "id_comprador": 16,
+      "fecha_creacion": "2026-12-08 10:55:00"
+    },
+    {
+      "id": 15,
+      "id_carrito": 15,
+      "id_comprador": 5,
+      "fecha_creacion": "2026-12-08 11:00:00"
     }
   ],
   "carrito_detalles": [
     {
+      "id": 1,
       "id_detalle_carrito": 1,
       "id_carrito": 1,
       "id_producto": 1,
       "cantidad": 1
     },
     {
+      "id": 2,
       "id_detalle_carrito": 2,
       "id_carrito": 1,
-      "id_producto": 3,
+      "id_producto": 5,
       "cantidad": 2
     },
     {
+      "id": 3,
       "id_detalle_carrito": 3,
       "id_carrito": 2,
+      "id_producto": 11,
+      "cantidad": 1
+    },
+    {
+      "id": 4,
+      "id_detalle_carrito": 4,
+      "id_carrito": 2,
+      "id_producto": 6,
+      "cantidad": 1
+    },
+    {
+      "id": 5,
+      "id_detalle_carrito": 5,
+      "id_carrito": 3,
+      "id_producto": 19,
+      "cantidad": 1
+    },
+    {
+      "id": 6,
+      "id_detalle_carrito": 6,
+      "id_carrito": 3,
+      "id_producto": 18,
+      "cantidad": 1
+    },
+    {
+      "id": 7,
+      "id_detalle_carrito": 7,
+      "id_carrito": 4,
+      "id_producto": 4,
+      "cantidad": 1
+    },
+    {
+      "id": 8,
+      "id_detalle_carrito": 8,
+      "id_carrito": 4,
+      "id_producto": 14,
+      "cantidad": 1
+    },
+    {
+      "id": 9,
+      "id_detalle_carrito": 9,
+      "id_carrito": 5,
       "id_producto": 2,
+      "cantidad": 2
+    },
+    {
+      "id": 10,
+      "id_detalle_carrito": 10,
+      "id_carrito": 5,
+      "id_producto": 7,
+      "cantidad": 1
+    },
+    {
+      "id": 11,
+      "id_detalle_carrito": 11,
+      "id_carrito": 6,
+      "id_producto": 3,
+      "cantidad": 1
+    },
+    {
+      "id": 12,
+      "id_detalle_carrito": 12,
+      "id_carrito": 6,
+      "id_producto": 9,
+      "cantidad": 1
+    },
+    {
+      "id": 13,
+      "id_detalle_carrito": 13,
+      "id_carrito": 7,
+      "id_producto": 8,
+      "cantidad": 1
+    },
+    {
+      "id": 14,
+      "id_detalle_carrito": 14,
+      "id_carrito": 7,
+      "id_producto": 12,
+      "cantidad": 1
+    },
+    {
+      "id": 15,
+      "id_detalle_carrito": 15,
+      "id_carrito": 8,
+      "id_producto": 13,
+      "cantidad": 1
+    },
+    {
+      "id": 16,
+      "id_detalle_carrito": 16,
+      "id_carrito": 8,
+      "id_producto": 1,
+      "cantidad": 2
+    },
+    {
+      "id": 17,
+      "id_detalle_carrito": 17,
+      "id_carrito": 9,
+      "id_producto": 15,
+      "cantidad": 1
+    },
+    {
+      "id": 18,
+      "id_detalle_carrito": 18,
+      "id_carrito": 9,
+      "id_producto": 16,
+      "cantidad": 1
+    },
+    {
+      "id": 19,
+      "id_detalle_carrito": 19,
+      "id_carrito": 10,
+      "id_producto": 10,
+      "cantidad": 1
+    },
+    {
+      "id": 20,
+      "id_detalle_carrito": 20,
+      "id_carrito": 10,
+      "id_producto": 17,
+      "cantidad": 1
+    },
+    {
+      "id": 21,
+      "id_detalle_carrito": 21,
+      "id_carrito": 11,
+      "id_producto": 20,
+      "cantidad": 1
+    },
+    {
+      "id": 22,
+      "id_detalle_carrito": 22,
+      "id_carrito": 11,
+      "id_producto": 3,
+      "cantidad": 1
+    },
+    {
+      "id": 23,
+      "id_detalle_carrito": 23,
+      "id_carrito": 12,
+      "id_producto": 12,
+      "cantidad": 1
+    },
+    {
+      "id": 24,
+      "id_detalle_carrito": 24,
+      "id_carrito": 12,
+      "id_producto": 4,
+      "cantidad": 1
+    },
+    {
+      "id": 25,
+      "id_detalle_carrito": 25,
+      "id_carrito": 13,
+      "id_producto": 6,
+      "cantidad": 1
+    },
+    {
+      "id": 26,
+      "id_detalle_carrito": 26,
+      "id_carrito": 13,
+      "id_producto": 11,
+      "cantidad": 1
+    },
+    {
+      "id": 27,
+      "id_detalle_carrito": 27,
+      "id_carrito": 14,
+      "id_producto": 19,
+      "cantidad": 1
+    },
+    {
+      "id": 28,
+      "id_detalle_carrito": 28,
+      "id_carrito": 14,
+      "id_producto": 20,
+      "cantidad": 1
+    },
+    {
+      "id": 29,
+      "id_detalle_carrito": 29,
+      "id_carrito": 15,
+      "id_producto": 2,
+      "cantidad": 1
+    },
+    {
+      "id": 30,
+      "id_detalle_carrito": 30,
+      "id_carrito": 15,
+      "id_producto": 9,
       "cantidad": 1
     }
   ],
   "favoritos": [
     {
+      "id": 1,
       "id_favorito": 1,
       "id_comprador": 2,
       "id_producto": 5
     },
     {
+      "id": 2,
       "id_favorito": 2,
       "id_comprador": 4,
       "id_producto": 11
     },
     {
+      "id": 3,
       "id_favorito": 3,
       "id_comprador": 1,
       "id_producto": 12
     },
     {
+      "id": 4,
       "id_favorito": 4,
       "id_comprador": 5,
       "id_producto": 15
+    },
+    {
+      "id": 5,
+      "id_favorito": 5,
+      "id_comprador": 6,
+      "id_producto": 19
+    },
+    {
+      "id": 6,
+      "id_favorito": 6,
+      "id_comprador": 6,
+      "id_producto": 10
+    },
+    {
+      "id": 7,
+      "id_favorito": 7,
+      "id_comprador": 1,
+      "id_producto": 14
+    },
+    {
+      "id": 8,
+      "id_favorito": 8,
+      "id_comprador": 2,
+      "id_producto": 9
+    },
+    {
+      "id": 9,
+      "id_favorito": 9,
+      "id_comprador": 7,
+      "id_producto": 2
+    },
+    {
+      "id": 10,
+      "id_favorito": 10,
+      "id_comprador": 7,
+      "id_producto": 6
+    },
+    {
+      "id": 11,
+      "id_favorito": 11,
+      "id_comprador": 8,
+      "id_producto": 3
+    },
+    {
+      "id": 12,
+      "id_favorito": 12,
+      "id_comprador": 8,
+      "id_producto": 16
+    },
+    {
+      "id": 13,
+      "id_favorito": 13,
+      "id_comprador": 9,
+      "id_producto": 8
+    },
+    {
+      "id": 14,
+      "id_favorito": 14,
+      "id_comprador": 9,
+      "id_producto": 4
+    },
+    {
+      "id": 15,
+      "id_favorito": 15,
+      "id_comprador": 10,
+      "id_producto": 13
+    },
+    {
+      "id": 16,
+      "id_favorito": 16,
+      "id_comprador": 10,
+      "id_producto": 12
+    },
+    {
+      "id": 17,
+      "id_favorito": 17,
+      "id_comprador": 11,
+      "id_producto": 15
+    },
+    {
+      "id": 18,
+      "id_favorito": 18,
+      "id_comprador": 11,
+      "id_producto": 17
+    },
+    {
+      "id": 19,
+      "id_favorito": 19,
+      "id_comprador": 12,
+      "id_producto": 7
+    },
+    {
+      "id": 20,
+      "id_favorito": 20,
+      "id_comprador": 12,
+      "id_producto": 11
+    },
+    {
+      "id": 21,
+      "id_favorito": 21,
+      "id_comprador": 13,
+      "id_producto": 18
+    },
+    {
+      "id": 22,
+      "id_favorito": 22,
+      "id_comprador": 13,
+      "id_producto": 20
+    },
+    {
+      "id": 23,
+      "id_favorito": 23,
+      "id_comprador": 14,
+      "id_producto": 14
+    },
+    {
+      "id": 24,
+      "id_favorito": 24,
+      "id_comprador": 14,
+      "id_producto": 1
+    },
+    {
+      "id": 25,
+      "id_favorito": 25,
+      "id_comprador": 15,
+      "id_producto": 9
+    },
+    {
+      "id": 26,
+      "id_favorito": 26,
+      "id_comprador": 15,
+      "id_producto": 5
+    },
+    {
+      "id": 27,
+      "id_favorito": 27,
+      "id_comprador": 4,
+      "id_producto": 10
+    },
+    {
+      "id": 28,
+      "id_favorito": 28,
+      "id_comprador": 16,
+      "id_producto": 19
+    },
+    {
+      "id": 29,
+      "id_favorito": 29,
+      "id_comprador": 16,
+      "id_producto": 13
+    },
+    {
+      "id": 30,
+      "id_favorito": 30,
+      "id_comprador": 5,
+      "id_producto": 2
     }
   ]
 }

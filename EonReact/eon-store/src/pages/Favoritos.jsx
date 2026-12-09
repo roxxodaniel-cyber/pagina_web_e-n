@@ -5,10 +5,10 @@ const Favoritos = () => {
   const usuario = JSON.parse(localStorage.getItem('usuarioEon') || 'null');
   const navigate = useNavigate();
 
-  const [favoritosCompletos, setFavoritosCompletos] = useState([]);
   const [cargando, setCargando] = useState(true);
-  const [filtroVista, setFiltroVista] = useState('todos');
-  const [compradorActual, setCompradorActual] = useState(null);
+  const [favoritosUsuario, setFavoritosUsuario] = useState([]);
+  const [idCompradorPrincipal, setIdCompradorPrincipal] = useState(null);
+  const [mensajeAccion, setMensajeAccion] = useState('');
 
   const cerrarSesion = () => {
     localStorage.removeItem('usuarioEon');
@@ -17,119 +17,204 @@ const Favoritos = () => {
   };
 
   useEffect(() => {
-    const cargarDatosFavoritos = async () => {
+    const cargarFavoritosCuenta = async () => {
+      if (!usuario) {
+        setCargando(false);
+        return;
+      }
+
       try {
         const [
-          resFav,
-          resProd,
-          resCat,
-          resComp,
           resUsers,
-          resVend
+          resCompradores,
+          resFavoritos,
+          resProductos,
+          resCategorias,
+          resVendedores,
+          resInventario
         ] = await Promise.all([
+          fetch('http://localhost:3000/users'),
+          fetch('http://localhost:3000/compradores'),
           fetch('http://localhost:3000/favoritos'),
           fetch('http://localhost:3000/productos'),
           fetch('http://localhost:3000/categoria'),
-          fetch('http://localhost:3000/compradores'),
-          fetch('http://localhost:3000/users'),
-          fetch('http://localhost:3000/vendedores')
+          fetch('http://localhost:3000/vendedores'),
+          fetch('http://localhost:3000/inventario')
         ]);
 
-        const favoritos = await resFav.json();
-        const productos = await resProd.json();
-        const categorias = await resCat.json();
-        const compradores = await resComp.json();
-        const usuarios = await resUsers.json();
-        const vendedores = await resVend.json();
+        const users = await resUsers.json();
+        const compradores = await resCompradores.json();
+        const favoritos = await resFavoritos.json();
+        const productos = await resProductos.json();
+        const categorias = await resCategorias.json();
+        const vendedores = await resVendedores.json();
+        const inventario = await resInventario.json();
 
-        if (usuario?.id_usuario) {
-          const compEncontrado = compradores.find(
-            (c) => Number(c.id_usuario) === Number(usuario.id_usuario)
+        // 1. Identificar el id_usuario real de la sesión actual
+        let idUsuarioReal = Number(usuario.id_usuario || usuario.id);
+        if (!idUsuarioReal && usuario.correo) {
+          const userDb = users.find(
+            (u) => u.correo?.toLowerCase() === usuario.correo.toLowerCase()
           );
-          setCompradorActual(compEncontrado || null);
+          if (userDb) idUsuarioReal = Number(userDb.id_usuario || userDb.id);
         }
 
-        const datosUnidos = favoritos.map((fav) => {
-          const producto = productos.find(
-            (p) => Number(p.id_producto) === Number(fav.id_producto)
-          );
+        // 2. Obtener únicamente los id_comprador vinculados a esta cuenta
+        const idsCompradorCuenta = compradores
+          .filter((c) => Number(c.id_usuario) === idUsuarioReal)
+          .map((c) => Number(c.id_comprador));
 
-          const categoria = producto
-            ? categorias.find(
-                (cat) => Number(cat.id_categoria) === Number(producto.id_categoria)
-              )
-            : null;
+        if (idsCompradorCuenta.length === 0) {
+          setFavoritosUsuario([]);
+          setCargando(false);
+          return;
+        }
 
-          const vendedor = producto
-            ? vendedores.find(
-                (v) => Number(v.id_vendedor) === Number(producto.id_vendedor)
-              )
-            : null;
+        setIdCompradorPrincipal(idsCompradorCuenta[0]);
 
-          const comprador = compradores.find(
-            (c) => Number(c.id_comprador) === Number(fav.id_comprador)
-          );
+        // 3. Filtrar exclusivamente los favoritos de este comprador
+        const misFavoritosFiltrados = favoritos.filter((f) =>
+          idsCompradorCuenta.includes(Number(f.id_comprador))
+        );
 
-          const infoUsuarioComprador = comprador
-            ? usuarios.find(
-                (u) => Number(u.id_usuario) === Number(comprador.id_usuario)
-              )
-            : null;
+        // 4. Enriquecer cada favorito con producto, categoría, vendedor y stock
+        const favoritosCompletos = misFavoritosFiltrados
+          .map((fav) => {
+            const producto = productos.find(
+              (p) => Number(p.id_producto) === Number(fav.id_producto)
+            );
+            if (!producto) return null;
 
-          return {
-            ...fav,
-            producto: producto || {
-              nombre_producto: 'Producto no disponible',
-              descripcion: 'Sin descripción registrada en la base de datos.',
-              precio: 0,
-              imagen: null
-            },
-            nombre_categoria: categoria ? categoria.nombre_categoria : 'Sin categoría',
-            imagen_categoria: categoria?.imagen || null,
-            nombre_emprendimiento: vendedor?.nombre_emprendimiento || 'Emprendimiento EÓN',
-            logo_vendedor: vendedor?.logo || null,
-            nombre_comprador: infoUsuarioComprador
-              ? `${infoUsuarioComprador.nombre} ${comprador?.apellido || ''}`.trim()
-              : `Comprador #${fav.id_comprador}`,
-            avatar_comprador: infoUsuarioComprador?.imagen || null
-          };
-        });
+            const categoria = categorias.find(
+              (cat) => Number(cat.id_categoria) === Number(producto.id_categoria)
+            );
+            const vendedor = vendedores.find(
+              (v) => Number(v.id_vendedor) === Number(producto.id_vendedor)
+            );
+            const stockInfo = inventario.find(
+              (inv) => Number(inv.id_producto) === Number(producto.id_producto)
+            );
 
-        setFavoritosCompletos(datosUnidos);
+            return {
+              ...fav,
+              producto,
+              nombreCategoria: categoria?.nombre_categoria || 'General',
+              vendedor,
+              stockDisponible: stockInfo?.stock ?? 0
+            };
+          })
+          .filter(Boolean);
+
+        setFavoritosUsuario(favoritosCompletos);
       } catch (error) {
-        console.error('Error al cargar los favoritos desde db.json:', error);
+        console.error('Error al cargar los favoritos del usuario:', error);
       } finally {
         setCargando(false);
       }
     };
 
-    cargarDatosFavoritos();
-  }, [usuario?.id_usuario]);
+    cargarFavoritosCuenta();
+  }, [usuario?.id_usuario, usuario?.id, usuario?.correo]);
 
-  const eliminarFavorito = async (fav) => {
-    const idRecurso = fav.id || fav.id_favorito;
-    try {
-      await fetch(`http://localhost:3000/favoritos/${idRecurso}`, {
-        method: 'DELETE'
-      });
-      setFavoritosCompletos((prev) =>
-        prev.filter((item) => item.id_favorito !== fav.id_favorito)
-      );
-    } catch (error) {
-      console.error('No se pudo eliminar el favorito:', error);
+  // Quitar producto de favoritos
+  const quitarDeFavoritos = async (favItem) => {
+    setFavoritosUsuario((prev) =>
+      prev.filter((el) => el.id_favorito !== favItem.id_favorito)
+    );
+
+    if (favItem.id) {
+      try {
+        await fetch(`http://localhost:3000/favoritos/${favItem.id}`, {
+          method: 'DELETE'
+        });
+        window.dispatchEvent(new Event('usuarioEonActualizado'));
+      } catch (error) {
+        console.error('Error al eliminar favorito:', error);
+      }
     }
   };
 
-  const listaVisible =
-    filtroVista === 'mios' && compradorActual
-      ? favoritosCompletos.filter(
-          (f) => Number(f.id_comprador) === Number(compradorActual.id_comprador)
-        )
-      : favoritosCompletos;
+  // Agregar producto favorito al carrito del usuario
+  const agregarAlCarrito = async (favItem) => {
+    if (!idCompradorPrincipal) return;
+
+    try {
+      const [resCarritos, resDetalles] = await Promise.all([
+        fetch('http://localhost:3000/carrito'),
+        fetch('http://localhost:3000/carrito_detalles')
+      ]);
+
+      const carritos = await resCarritos.json();
+      const detalles = await resDetalles.json();
+
+      // Buscar o crear el carrito del comprador
+      let carritoUsuario = carritos.find(
+        (c) => Number(c.id_comprador) === Number(idCompradorPrincipal)
+      );
+
+      if (!carritoUsuario) {
+        const nuevoIdCarrito =
+          carritos.reduce((max, c) => Math.max(max, Number(c.id_carrito || 0)), 0) + 1;
+
+        const nuevoCarrito = {
+          id: nuevoIdCarrito,
+          id_carrito: nuevoIdCarrito,
+          id_comprador: idCompradorPrincipal,
+          fecha_creacion: new Date().toISOString().slice(0, 19).replace('T', ' ')
+        };
+
+        const resCrear = await fetch('http://localhost:3000/carrito', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(nuevoCarrito)
+        });
+        carritoUsuario = await resCrear.json();
+      }
+
+      // Verificar si el producto ya está en el carrito
+      const detalleExistente = detalles.find(
+        (d) =>
+          Number(d.id_carrito) === Number(carritoUsuario.id_carrito) &&
+          Number(d.id_producto) === Number(favItem.id_producto)
+      );
+
+      if (detalleExistente && detalleExistente.id) {
+        await fetch(`http://localhost:3000/carrito_detalles/${detalleExistente.id}`, {
+          method: 'PATCH',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ cantidad: Number(detalleExistente.cantidad) + 1 })
+        });
+      } else {
+        const nuevoIdDetalle =
+          detalles.reduce(
+            (max, d) => Math.max(max, Number(d.id_detalle_carrito || 0)),
+            0
+          ) + 1;
+
+        await fetch('http://localhost:3000/carrito_detalles', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            id: nuevoIdDetalle,
+            id_detalle_carrito: nuevoIdDetalle,
+            id_carrito: carritoUsuario.id_carrito,
+            id_producto: favItem.id_producto,
+            cantidad: 1
+          })
+        });
+      }
+
+      window.dispatchEvent(new Event('usuarioEonActualizado'));
+      setMensajeAccion(`"${favItem.producto.nombre_producto}" se agregó a tu carrito.`);
+      setTimeout(() => setMensajeAccion(''), 3000);
+    } catch (error) {
+      console.error('Error al agregar favorito al carrito:', error);
+    }
+  };
 
   return (
     <div className="panel-comprador">
-      {/* MENÚ LATERAL (IZQUIERDA) */}
+      {/* MENÚ LATERAL IZQUIERDO */}
       <aside className="menu-comprador">
         <div className="titulo-menu">
           <span>MI CUENTA</span>
@@ -156,8 +241,8 @@ const Favoritos = () => {
 
         <div className="menu-inferior">
           <div className="usuario-info">
-            <strong>{usuario?.nombre || 'daniel'}</strong>
-            <span>{usuario?.correo || 'roxxodaniel@gmail.com'}</span>
+            <strong>{usuario?.nombre || 'Comprador'}</strong>
+            <span>{usuario?.correo || 'correo@eon.com'}</span>
           </div>
           <Link to="/" className="volver-tienda">
             <i className="fa-solid fa-house"></i> Ir a la tienda
@@ -170,145 +255,87 @@ const Favoritos = () => {
 
       {/* CONTENIDO PRINCIPAL DE FAVORITOS */}
       <main className="contenido-comprador">
-        <section className="encabezado-favoritos">
-          <div className="encabezado-favoritos-texto">
-            <span className="etiqueta-dorada-favoritos">LISTA DE DESEOS · BASE DE DATOS</span>
-            <h1>Mis Productos Favoritos</h1>
-            <p>
-              Consulta todos los productos guardados y conectados desde{' '}
-              <code>db.json</code> mediante llaves foráneas.
-            </p>
-          </div>
 
-          <div className="controles-favoritos">
-            <span className="contador-favoritos">
-              <i className="fa-solid fa-heart"></i> {listaVisible.length} guardados
+        {mensajeAccion && (
+          <div className="alerta-compra-confirmada" style={{ marginBottom: '20px' }}>
+            <i className="fa-solid fa-circle-check"></i>
+            <span>
+              {mensajeAccion} <Link to="/carrito">Ver carrito</Link>
             </span>
-
-            {compradorActual && (
-              <div className="filtros-favoritos">
-                <button
-                  type="button"
-                  className={`btn-filtro-fav ${filtroVista === 'todos' ? 'activo' : ''}`}
-                  onClick={() => setFiltroVista('todos')}
-                >
-                  Todos ({favoritosCompletos.length})
-                </button>
-                <button
-                  type="button"
-                  className={`btn-filtro-fav ${filtroVista === 'mios' ? 'activo' : ''}`}
-                  onClick={() => setFiltroVista('mios')}
-                >
-                  Solo míos
-                </button>
-              </div>
-            )}
           </div>
-        </section>
+        )}
 
         {cargando ? (
           <div className="estado-favoritos-vacio">
             <i className="fa-solid fa-spinner fa-spin"></i>
-            <p>Cargando productos favoritos desde la base de datos...</p>
+            <p>Cargando tus productos guardados...</p>
           </div>
-        ) : listaVisible.length === 0 ? (
+        ) : favoritosUsuario.length === 0 ? (
           <div className="estado-favoritos-vacio">
             <i className="fa-regular fa-heart"></i>
-            <h3>Aún no hay productos favoritos</h3>
-            <p>Explora el catálogo de emprendimientos locales y guarda los que más te gusten.</p>
+            <h3>Aún no tienes productos favoritos</h3>
+            <p>Explora el catálogo y guarda las prendas que te interesen.</p>
             <Link to="/categorias" className="boton-dorado">
               Explorar catálogo <i className="fa-solid fa-arrow-right"></i>
             </Link>
           </div>
         ) : (
-          <section className="rejilla-favoritos">
-            {listaVisible.map((item) => (
-              <article key={item.id_favorito} className="tarjeta-favorito">
-                <div className="tarjeta-favorito-superior">
-                  <span className="etiqueta-categoria-fav">
-                    {item.imagen_categoria && (
-                      <img
-                        src={item.imagen_categoria}
-                        alt={item.nombre_categoria}
-                        className="icono-categoria-fav"
-                      />
-                    )}
-                    {item.nombre_categoria}
-                  </span>
-
+          <div className="grid-favoritos">
+            {favoritosUsuario.map((fav) => (
+              <article key={fav.id_favorito} className="tarjeta-favorito">
+                <div className="imagen-favorito">
+                  <img
+                    src={fav.producto.imagen}
+                    alt={fav.producto.nombre_producto}
+                  />
                   <button
                     type="button"
                     className="btn-quitar-favorito"
+                    onClick={() => quitarDeFavoritos(fav)}
                     title="Quitar de favoritos"
-                    onClick={() => eliminarFavorito(item)}
                   >
-                    <i className="fa-solid fa-heart"></i>
+                    <i className="fa-solid fa-heart-crack"></i>
                   </button>
                 </div>
 
-                {/* IMAGEN BASE64 DEL PRODUCTO */}
-                <div className="tarjeta-favorito-visual">
-                  {item.producto.imagen ? (
-                    <img
-                      src={item.producto.imagen}
-                      alt={item.producto.nombre_producto}
-                      className="imagen-producto-fav"
-                    />
-                  ) : (
-                    <div className="placeholder-imagen-fav">
-                      <i className="fa-solid fa-bag-shopping"></i>
-                      <span>ID Producto #{item.id_producto}</span>
+                <div className="cuerpo-favorito">
+                  <span className="categoria-favorito">{fav.nombreCategoria}</span>
+                  <h3>{fav.producto.nombre_producto}</h3>
+                  <p className="descripcion-favorito">{fav.producto.descripcion}</p>
+
+                  {fav.vendedor && (
+                    <div className="tienda-favorito">
+                      <img
+                        src={fav.vendedor.logo}
+                        alt={fav.vendedor.nombre_emprendimiento}
+                      />
+                      <span>{fav.vendedor.nombre_emprendimiento}</span>
                     </div>
                   )}
-                </div>
 
-                <div className="tarjeta-favorito-cuerpo">
-                  {/* LOGO BASE64 DEL VENDEDOR */}
-                  <span className="tienda-favorito">
-                    {item.logo_vendedor ? (
-                      <img
-                        src={item.logo_vendedor}
-                        alt={item.nombre_emprendimiento}
-                        className="logo-tienda-fav"
-                      />
-                    ) : (
-                      <i className="fa-solid fa-store"></i>
-                    )}
-                    {item.nombre_emprendimiento}
-                  </span>
-
-                  <h3>{item.producto.nombre_producto}</h3>
-                  <p className="descripcion-favorito">{item.producto.descripcion}</p>
-
-                  {/* AVATAR BASE64 Y LLAVES FORÁNEAS DEL COMPRADOR */}
-                  <div className="metadatos-foraneas-fav">
-                    {item.avatar_comprador && (
-                      <img
-                        src={item.avatar_comprador}
-                        alt={item.nombre_comprador}
-                        className="avatar-comprador-fav"
-                      />
-                    )}
-                    <span>
-                      <strong>Fav #{item.id_favorito}</strong> · {item.nombre_comprador} (ID:{' '}
-                      {item.id_comprador})
-                    </span>
-                  </div>
-
-                  <div className="tarjeta-favorito-pie">
-                    <div className="precio-favorito">
-                      <span>Precio</span>
-                      <strong>${Number(item.producto.precio).toFixed(2)}</strong>
+                  <div className="pie-favorito">
+                    <div className="precio-stock-favorito">
+                      <strong>${Number(fav.producto.precio).toFixed(2)}</strong>
+                      <span>
+                        {fav.stockDisponible > 0
+                          ? `Disponible (${fav.stockDisponible})`
+                          : 'Agotado'}
+                      </span>
                     </div>
 
-                    <Link to="/carrito" className="btn-agregar-carrito-fav">
+                    <button
+                      type="button"
+                      className="btn-mover-carrito-favorito"
+                      onClick={() => agregarAlCarrito(fav)}
+                      disabled={fav.stockDisponible <= 0}
+                    >
                       <i className="fa-solid fa-cart-plus"></i> Agregar
-                    </Link>
+                    </button>
                   </div>
                 </div>
               </article>
             ))}
-          </section>
+          </div>
         )}
       </main>
     </div>

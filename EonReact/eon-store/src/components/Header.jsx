@@ -106,9 +106,9 @@ const Header = () => {
           <i className={`fa-solid ${isDarkMode ? 'fa-sun' : 'fa-moon'}`}></i>
         </button>
 
-        <button type="button" className="btn-icono" title="Favoritos">
+        <Link to="/favoritos" className="btn-icono" title="Favoritos">
           <i className="fa-regular fa-heart"></i>
-        </button>
+        </Link>
 
         <Link to="/carrito" className="btn-icono" title="Carrito">
           <i className="fa-solid fa-cart-shopping"></i>

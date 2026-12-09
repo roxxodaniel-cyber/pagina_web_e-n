@@ -15,6 +15,8 @@ import './App.css';
 import PanelComprador from './pages/panelComprador';
 import PanelVendedor from './pages/PanelVendedor';
 import Favoritos from './pages/Favoritos';
+import MisPedidos from './pages/MisPedidos.jsx';
+import MiPerfil from './pages/MiPerfil';
 
 function App() {
   return (
@@ -93,6 +95,37 @@ function App() {
                 <Footer />
                 </div>
           } />
+
+        <Route path="/mis-pedidos" element={
+            <div className="App" style={{
+              display: 'flex',
+              flexDirection: 'column',
+              minHeight: '100vh',
+              backgroundColor: '#121212'
+            }}>
+              <Header />
+              <main style={{ flex: 1 }}>
+                <MisPedidos />
+              </main>
+              <Footer />
+            </div>
+          } />
+
+        <Route path="/perfil" element={
+            <div className="App" style={{
+              display: 'flex',
+              flexDirection: 'column',
+              minHeight: '100vh',
+              backgroundColor: '#121212'
+            }}>
+              <Header />
+              <main style={{ flex: 1 }}>
+                <MiPerfil />
+              </main>
+              <Footer />
+            </div>
+          } />
+
         <Route path="/elegir-registro" element={<ElegirRegistro />} />
         <Route path="/registro" element={<ElegirRegistro />} />
         <Route path="/registro-vendedor" element={<RegistroVendedor />} />

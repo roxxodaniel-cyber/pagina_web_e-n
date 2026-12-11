@@ -1085,3 +1085,38 @@ footer {
         min-height: 300px;
     }
 }
+
+.check-tema {
+    display: none;
+}
+
+body:has(.check-tema:checked) {
+    background-color: #f5f5f5;
+    color: #222222;
+}
+
+body:has(.check-tema:checked) .fondo {
+    background-color: #ffffff;
+    border-bottom: 1px solid #dddddd;
+}
+
+body:has(.check-tema:checked) .logo a,
+body:has(.check-tema:checked) .vista_comienzo a,
+body:has(.check-tema:checked) .Inicio,
+body:has(.check-tema:checked) .btn-icono {
+    color: #222222;
+}
+
+body:has(.check-tema:checked) .buscador {
+    background-color: #ffffff;
+}
+
+body:has(.check-tema:checked) .buscador input {
+    background-color: #eeeeee;
+    color: #222222;
+}
+
+body:has(.check-tema:checked) .explorar {
+    background-color: #f5f5f5;
+    color: #222222;
+}

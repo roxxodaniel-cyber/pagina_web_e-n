@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favoritos | EÓN</title>
+
+    <link rel="icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/favoritos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="fondo">
+        <div class="nav-izquierda">
+
+            <div class="logo">
+                <a href="inicio.html">
+                    <img src="img/logo.png" alt="Logo Eón" class="logo-img">
+                </a>
+
+                <a href="inicio.html">
+                    <h1>EÓN</h1>
+                </a>
+            </div>
+
+            <nav class="vista_comienzo">
+                <a href="inicio.html">Inicio</a>
+                <a href="ofertas.html">Ofertas</a>
+                <a href="categorias.html">Categorías</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+
+            <div class="Iconos">
+                <input type="checkbox" id="check-buscador" class="check-oculto">
+
+                <div class="barra-busqueda-desplegable">
+                    <input type="text" placeholder="Buscar productos...">
+
+                    <label for="check-buscador" class="cerrar-busqueda">
+                        <i class="fa-solid fa-xmark"></i>
+                    </label>
+                </div>
+
+                <label for="check-buscador" class="btn-icono" title="Búsqueda">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </label>
+
+                <button class="btn-icono" title="Tema claro/oscuro">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+
+                <a href="favoritos.html" class="btn-icono" title="Favoritos">
+                    <i class="fa-regular fa-heart"></i>
+                </a>
+
+                <a href="carrito.html" class="btn-icono" title="Carrito">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a>
+
+                <a href="iniciar_sesion.html" class="Inicio">Iniciar Sesión</a>
+                <a href="elegir_registro.html" class="Registrarse">Registrarse</a>
+            </div>
+
+        </div>
+    </header>
+
+    <div class="buscador">
+        <input type="text" placeholder="¿Qué estás buscando?">
+        <button>Buscar</button>
+    </div>
+
+    <main class="contenido">
+
+        <p class="subtitulo">Tu colección</p>
+        <h2>Mis favoritos</h2>
+
+        <section class="seccion-favoritos">
+
+            <div class="titulo-seccion">
+                <div>
+                    <span>PRODUCTOS GUARDADOS</span>
+                    <h3>Tu selección favorita</h3>
+                </div>
+
+                <a href="categorias.html">Explorar catálogo</a>
+            </div>
+
+            <div class="grid-favoritos">
+
+                <article class="tarjeta-favorito">
+
+                    <div class="imagen-favorito">
+                        <div class="etiqueta">OFERTA</div>
+
+                        <button class="btn-quitar-favorito" title="Quitar de favoritos">
+                            <i class="fa-solid fa-heart"></i>
+                        </button>
+
+                        <div class="icono-producto">
+                            <i class="fa-solid fa-shirt"></i>
+                        </div>
+                    </div>
+
+                    <div class="cuerpo-favorito">
+
+                        <span class="categoria-favorito">Ropa</span>
+
+                        <h3>Camisa casual</h3>
+
+                        <p class="descripcion-favorito">
+                            Camisa casual de excelente calidad, ideal para cualquier ocasión.
+                        </p>
+
+                        <div class="tienda-favorito">
+                            <i class="fa-solid fa-store"></i>
+                            <span>Moda Urbana</span>
+                        </div>
+
+                        <div class="pie-favorito">
+
+                            <div class="precio-stock-favorito">
+                                <strong>$45.000</strong>
+                                <span>Disponible (10)</span>
+                            </div>
+
+                            <button class="btn-mover-carrito-favorito">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                Agregar
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta-favorito">
+
+                    <div class="imagen-favorito">
+                        <div class="etiqueta premium">PREMIUM</div>
+
+                        <button class="btn-quitar-favorito" title="Quitar de favoritos">
+                            <i class="fa-solid fa-heart"></i>
+                        </button>
+
+                        <div class="icono-producto">
+                            <i class="fa-solid fa-shirt"></i>
+                        </div>
+                    </div>
+
+                    <div class="cuerpo-favorito">
+
+                        <span class="categoria-favorito">Ropa</span>
+
+                        <h3>Chaqueta urbana</h3>
+
+                        <p class="descripcion-favorito">
+                            Chaqueta moderna con diseño urbano y materiales resistentes.
+                        </p>
+
+                        <div class="tienda-favorito">
+                            <i class="fa-solid fa-store"></i>
+                            <span>Estilo Local</span>
+                        </div>
+
+                        <div class="pie-favorito">
+
+                            <div class="precio-stock-favorito">
+                                <strong>$90.000</strong>
+                                <span>Disponible (5)</span>
+                            </div>
+
+                            <button class="btn-mover-carrito-favorito">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                Agregar
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta-favorito">
+
+                    <div class="imagen-favorito">
+                        <div class="etiqueta">NUEVO</div>
+
+                        <button class="btn-quitar-favorito" title="Quitar de favoritos">
+                            <i class="fa-solid fa-heart"></i>
+                        </button>
+
+                        <div class="icono-producto">
+                            <i class="fa-solid fa-shoe-prints"></i>
+                        </div>
+                    </div>
+
+                    <div class="cuerpo-favorito">
+
+                        <span class="categoria-favorito">Calzado</span>
+
+                        <h3>Tenis deportivos</h3>
+
+                        <p class="descripcion-favorito">
+                            Tenis cómodos y versátiles para tus actividades diarias.
+                        </p>
+
+                        <div class="tienda-favorito">
+                            <i class="fa-solid fa-store"></i>
+                            <span>Calzado Bogotá</span>
+                        </div>
+
+                        <div class="pie-favorito">
+
+                            <div class="precio-stock-favorito">
+                                <strong>$120.000</strong>
+                                <span>Disponible (8)</span>
+                            </div>
+
+                            <button class="btn-mover-carrito-favorito">
+                                <i class="fa-solid fa-cart-plus"></i>
+                                Agregar
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="tarjeta-favorito">
+
+                    <div class="imagen-favorito">
+                        <div class="etiqueta premium">PREMIUM</div>
+
+                        <button class="btn-quitar-favorito" title="Quitar de favoritos">
+                            <i class="fa-solid fa-heart"></i>
+                        </button>
+
+                        <div class="icono-producto">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </div>
+                    </div>
+
+                    <div class="cuerpo-favorito">
+
+                        <span class="categoria-favorito">Accesorios</span>
+
+                        <h3>Bolso casual</h3>
+
+                        <p class="descripcion-favorito">
+                            Bolso de diseño moderno, práctico y fácil de combinar.
+                        </p>
+
+                        <div class="tienda-favorito">
+                            <i class="fa-solid fa-store"></i>
+                            <span>Detalles Únicos</span>
+                        </div>
+
+                        <div class="pie-favorito">
+
+                            <div class="precio-stock-favorito">
+                                <strong>$75.000</strong>
+                                <span>Agotado</span>
+                            </div>
+
+                            <button class="btn-mover-carrito-favorito agotado" disabled>
+                                <i class="fa-solid fa-cart-plus"></i>
+                                Agregar
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

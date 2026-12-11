@@ -17,6 +17,7 @@ import PanelVendedor from './pages/PanelVendedor';
 import Favoritos from './pages/Favoritos';
 import MisPedidos from './pages/MisPedidos.jsx';
 import MiPerfil from './pages/MiPerfil';
+import PanelAdmin from './pages/PanelAdmin';
 
 function App() {
   return (
@@ -125,6 +126,8 @@ function App() {
               <Footer />
             </div>
           } />
+
+          <Route path="/admin" element={<PanelAdmin />} />
 
         <Route path="/elegir-registro" element={<ElegirRegistro />} />
         <Route path="/registro" element={<ElegirRegistro />} />

@@ -3841,3 +3841,268 @@ body.light-mode .fila-input-cupon input {
   color: #111111;
 }
 
+-- css admin 
+.btn-nav-admin {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: #a1a1aa;
+  text-align: left;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-nav-admin:hover,
+.btn-nav-admin.activo {
+  background-color: #26231b;
+  color: #d4af37;
+  font-weight: bold;
+}
+
+.grid-kpis-admin {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.tarjeta-kpi-admin {
+  background-color: #1c1c1c;
+  border: 1px solid #2e2e2e;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.tarjeta-kpi-admin i {
+  font-size: 26px;
+  color: #d4af37;
+  background-color: #26231b;
+  border: 1px solid #5c4b1c;
+  padding: 14px;
+  border-radius: 10px;
+}
+
+.tarjeta-kpi-admin span {
+  display: block;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #a1a1aa;
+  margin-bottom: 4px;
+}
+
+.tarjeta-kpi-admin strong {
+  font-size: 22px;
+  color: #ffffff;
+}
+
+.bloque-admin-tabla {
+  background-color: #1c1c1c;
+  border: 1px solid #2e2e2e;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.cabecera-tabla-admin {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.bloque-admin-tabla h3 {
+  font-family: Georgia, serif;
+  font-size: 18px;
+  color: #ffffff;
+  margin: 0 0 16px 0;
+}
+
+.cabecera-tabla-admin h3 {
+  margin: 0;
+}
+
+.buscador-admin {
+  background-color: #141414;
+  border: 1px solid #333333;
+  border-radius: 8px;
+  padding: 8px 14px;
+  color: #ffffff;
+  font-size: 13px;
+  min-width: 240px;
+}
+
+.tabla-responsive-admin {
+  overflow-x: auto;
+}
+
+.tabla-admin {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.tabla-admin th {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 1px solid #2e2e2e;
+  color: #d4af37;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.tabla-admin td {
+  padding: 12px;
+  border-bottom: 1px solid #252525;
+  color: #d4d4d8;
+  vertical-align: middle;
+}
+
+.celda-con-img-admin {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.celda-con-img-admin img {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.celda-con-img-admin img.avatar-tabla-admin {
+  border-radius: 50%;
+}
+
+.texto-dorado-admin {
+  color: #d4af37;
+  font-weight: bold;
+}
+
+.select-admin {
+  background-color: #141414;
+  border: 1px solid #3f3f46;
+  color: #ffffff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.badge-estado-inactivo {
+  background-color: rgba(239, 68, 68, 0.15);
+  border: 1px solid #ef4444;
+  color: #f87171;
+  padding: 4px 10px;
+  border-radius: 14px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.btn-accion-tabla-admin {
+  background-color: #26231b;
+  border: 1px solid #d4af37;
+  color: #d4af37;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.form-nuevo-cupon-admin {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.form-nuevo-cupon-admin input {
+  background-color: #141414;
+  border: 1px solid #333333;
+  border-radius: 8px;
+  padding: 9px 12px;
+  color: #ffffff;
+  font-size: 13px;
+}
+
+body.light-mode .tarjeta-kpi-admin,
+body.light-mode .bloque-admin-tabla {
+  background-color: var(--bg-secundario);
+  border-color: var(--borde);
+}
+
+body.light-mode .tarjeta-kpi-admin strong,
+body.light-mode .bloque-admin-tabla h3 {
+  color: #111111;
+}
+
+body.light-mode .tabla-admin td {
+  color: #333333;
+  border-bottom-color: #e5e5e5;
+}
+
+body.light-mode .buscador-admin,
+body.light-mode .select-admin,
+body.light-mode .form-nuevo-cupon-admin input {
+  background-color: #f4f4f4;
+  border-color: #dddddd;
+  color: #111111;
+}
+
+/* Igualar botones de pestañas del admin al estilo de los enlaces del menú */
+.menu-comprador nav button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 16px;
+  background: transparent;
+  border: none;
+  border-left: 3px solid transparent;
+  border-radius: 8px;
+  color: #a1a1aa;
+  font-family: inherit;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.menu-comprador nav button:hover {
+  background-color: rgba(212, 175, 55, 0.08);
+  color: #ffffff;
+}
+
+.menu-comprador nav button.activo {
+  background-color: #26231b;
+  border-left: 3px solid #d4af37;
+  color: #d4af37;
+  font-weight: 600;
+}
+
+/* Modo claro */
+body.light-mode .menu-comprador nav button {
+  color: #555555;
+}
+
+body.light-mode .menu-comprador nav button:hover {
+  background-color: rgba(212, 175, 55, 0.12);
+  color: #111111;
+}
+
+body.light-mode .menu-comprador nav button.activo {
+  background-color: rgba(212, 175, 55, 0.18);
+  border-left: 3px solid #d4af37;
+  color: #9e7d19;
+}

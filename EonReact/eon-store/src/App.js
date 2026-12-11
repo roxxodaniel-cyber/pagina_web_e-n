@@ -75,7 +75,7 @@ function App() {
                 <Footer />
                 </div>
 } />
-<Route path="/panel-vendedor" element={
+<Route path="/panel-vendedor/*" element={
   <div className="App" style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh', backgroundColor: '#121212' }}>
     <Header />
     <main style={{ flex: 1 }}><PanelVendedor /></main>
